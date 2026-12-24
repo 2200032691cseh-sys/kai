@@ -1,0 +1,1520 @@
+{
+ "products": [
+  {
+   "id": 0,
+   "name": "Petal Veil Lip Balm",
+   "category": "Lip",
+   "skin": "Dry",
+   "need": "Softness",
+   "description": "A lip balm with Squalane and a satin veil. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Squalane, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 340,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 585,
+     "stock": true
+    },
+    {
+     "size": "24 g",
+     "price": 830,
+     "stock": true
+    }
+   ],
+   "related": [
+    1,
+    8
+   ]
+  },
+  {
+   "id": 1,
+   "name": "Fig Silk Lip Balm",
+   "category": "Lip",
+   "skin": "Normal",
+   "need": "Softness",
+   "description": "A lip balm with Sunflower Seed Oil and a silky glide. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Sunflower Seed Oil, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 370,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 636,
+     "stock": true
+    }
+   ],
+   "related": [
+    2,
+    9
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Bare Apricot Lip Balm",
+   "category": "Lip",
+   "skin": "Combination",
+   "need": "Softness",
+   "description": "A lip balm with Jojoba Seed Oil and a barely there layer. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Jojoba Seed Oil, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 400,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 688,
+     "stock": true
+    }
+   ],
+   "related": [
+    3,
+    10
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Cocoa Drift Lip Balm",
+   "category": "Lip",
+   "skin": "Oily",
+   "need": "Softness",
+   "description": "A lip balm with Meadowfoam Seed Oil and a soft matte touch. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Meadowfoam Seed Oil, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 430,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 740,
+     "stock": true
+    }
+   ],
+   "related": [
+    4,
+    11
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Rose Clay Lip Balm",
+   "category": "Lip",
+   "skin": "Mature",
+   "need": "Softness",
+   "description": "A lip balm with Argan Oil and a plush finish. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Argan Oil, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 460,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 791,
+     "stock": true
+    }
+   ],
+   "related": [
+    5,
+    12
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Pearl Tea Lip Balm",
+   "category": "Lip",
+   "skin": "Sensitive",
+   "need": "Softness",
+   "description": "A lip balm with Apricot Kernel Oil and a smooth cushion. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Apricot Kernel Oil, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 490,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 843,
+     "stock": true
+    }
+   ],
+   "related": [
+    6,
+    13
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Soft Plum Lip Balm",
+   "category": "Lip",
+   "skin": "Dry",
+   "need": "Softness",
+   "description": "A lip balm with Ricinus Communis Seed Oil and a dewy sheen. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 520,
+     "stock": true
+    },
+    {
+     "size": "16 g",
+     "price": 894,
+     "stock": true
+    }
+   ],
+   "related": [
+    7,
+    14
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Dune Melt Lip Balm",
+   "category": "Lip",
+   "skin": "Normal",
+   "need": "Softness",
+   "description": "A lip balm with Caprylic/Capric Triglyceride and a melting texture. Keep it close for a quick touch-up.",
+   "ingredients": "Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Caprylic/Capric Triglyceride, Tocopherol",
+   "use": "Smooth a thin layer over clean lips.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep away from heat.",
+   "variants": [
+    {
+     "size": "8 g",
+     "price": 550,
+     "stock": false
+    },
+    {
+     "size": "16 g",
+     "price": 946,
+     "stock": true
+    }
+   ],
+   "related": [
+    0,
+    15
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Cloud Rinse Cleanser",
+   "category": "Cleanse",
+   "skin": "Normal",
+   "need": "Cleansing",
+   "description": "A cleanser with Coco Glucoside and a satin veil. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 620,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1066,
+     "stock": true
+    }
+   ],
+   "related": [
+    9,
+    16
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Milk River Cleanser",
+   "category": "Cleanse",
+   "skin": "Combination",
+   "need": "Cleansing",
+   "description": "A cleanser with Decyl Glucoside and a silky glide. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Decyl Glucoside, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 650,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1118,
+     "stock": true
+    }
+   ],
+   "related": [
+    10,
+    17
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Quiet Foam Cleanser",
+   "category": "Cleanse",
+   "skin": "Oily",
+   "need": "Cleansing",
+   "description": "A cleanser with Lauryl Glucoside and a barely there layer. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Lauryl Glucoside, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 680,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1170,
+     "stock": true
+    }
+   ],
+   "related": [
+    11,
+    18
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Tea Shore Cleanser",
+   "category": "Cleanse",
+   "skin": "Mature",
+   "need": "Cleansing",
+   "description": "A cleanser with Sodium Cocoyl Isethionate and a soft matte touch. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Sodium Cocoyl Isethionate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 710,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1221,
+     "stock": true
+    }
+   ],
+   "related": [
+    12,
+    19
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Rice Rain Cleanser",
+   "category": "Cleanse",
+   "skin": "Sensitive",
+   "need": "Cleansing",
+   "description": "A cleanser with Cocamidopropyl Betaine and a plush finish. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Cocamidopropyl Betaine, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 740,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1273,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1806,
+     "stock": true
+    }
+   ],
+   "related": [
+    13,
+    20
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Pale Stone Cleanser",
+   "category": "Cleanse",
+   "skin": "Dry",
+   "need": "Cleansing",
+   "description": "A cleanser with Sodium Lauroyl Sarcosinate and a smooth cushion. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Sodium Lauroyl Sarcosinate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 770,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1324,
+     "stock": true
+    }
+   ],
+   "related": [
+    14,
+    21
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Amber Wash Cleanser",
+   "category": "Cleanse",
+   "skin": "Normal",
+   "need": "Cleansing",
+   "description": "A cleanser with Disodium Cocoamphodiacetate and a dewy sheen. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Disodium Cocoamphodiacetate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 800,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1376,
+     "stock": true
+    }
+   ],
+   "related": [
+    15,
+    22
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Linen Dew Cleanser",
+   "category": "Cleanse",
+   "skin": "Combination",
+   "need": "Cleansing",
+   "description": "A cleanser with Sodium Methyl Cocoyl Taurate and a melting texture. Made for a short rinse at the sink.",
+   "ingredients": "Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Sodium Methyl Cocoyl Taurate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage onto wet skin and rinse thoroughly.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Rinse off fully.",
+   "variants": [
+    {
+     "size": "100 ml",
+     "price": 830,
+     "stock": true
+    },
+    {
+     "size": "200 ml",
+     "price": 1428,
+     "stock": true
+    }
+   ],
+   "related": [
+    8,
+    23
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Dew Reserve Serum",
+   "category": "Serum",
+   "skin": "Combination",
+   "need": "Hydration",
+   "description": "A serum with Glycerin and a satin veil. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Glycerin, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 980,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 1686,
+     "stock": true
+    }
+   ],
+   "related": [
+    17,
+    24
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Copper Dawn Serum",
+   "category": "Serum",
+   "skin": "Oily",
+   "need": "Hydration",
+   "description": "A serum with Propanediol and a silky glide. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1010,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 1737,
+     "stock": true
+    }
+   ],
+   "related": [
+    18,
+    25
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Water Thread Serum",
+   "category": "Serum",
+   "skin": "Mature",
+   "need": "Hydration",
+   "description": "A serum with Sodium Hyaluronate and a barely there layer. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1040,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 1789,
+     "stock": true
+    }
+   ],
+   "related": [
+    19,
+    26
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Pear Nectar Serum",
+   "category": "Serum",
+   "skin": "Sensitive",
+   "need": "Hydration",
+   "description": "A serum with Betaine and a soft matte touch. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Betaine, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1070,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 1840,
+     "stock": true
+    }
+   ],
+   "related": [
+    20,
+    27
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Silver Mist Serum",
+   "category": "Serum",
+   "skin": "Dry",
+   "need": "Hydration",
+   "description": "A serum with Sodium PCA and a plush finish. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Sodium PCA, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1100,
+     "stock": false
+    },
+    {
+     "size": "60 ml",
+     "price": 1892,
+     "stock": true
+    }
+   ],
+   "related": [
+    21,
+    28
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Moss Light Serum",
+   "category": "Serum",
+   "skin": "Normal",
+   "need": "Hydration",
+   "description": "A serum with Panthenol and a smooth cushion. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Panthenol, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1130,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 1944,
+     "stock": true
+    }
+   ],
+   "related": [
+    22,
+    29
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Glass Tide Serum",
+   "category": "Serum",
+   "skin": "Combination",
+   "need": "Hydration",
+   "description": "A serum with Sorbitol and a dewy sheen. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Sorbitol, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1160,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 1995,
+     "stock": true
+    }
+   ],
+   "related": [
+    23,
+    30
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Even Ember Serum",
+   "category": "Serum",
+   "skin": "Oily",
+   "need": "Hydration",
+   "description": "A serum with Trehalose and a melting texture. A light step between washing and cream.",
+   "ingredients": "Aqua, Propanediol, Sodium Hyaluronate, Trehalose, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Pat two drops onto clean skin before moisturiser.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Keep the dropper clean.",
+   "variants": [
+    {
+     "size": "30 ml",
+     "price": 1190,
+     "stock": true
+    },
+    {
+     "size": "60 ml",
+     "price": 2047,
+     "stock": true
+    }
+   ],
+   "related": [
+    16,
+    31
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Still Water Cream",
+   "category": "Moisturise",
+   "skin": "Oily",
+   "need": "Comfort",
+   "description": "A cream with Jojoba Seed Oil and a satin veil. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Jojoba Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 850,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1462,
+     "stock": true
+    },
+    {
+     "size": "150 ml",
+     "price": 2074,
+     "stock": true
+    }
+   ],
+   "related": [
+    25,
+    32
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Oat Cushion Cream",
+   "category": "Moisturise",
+   "skin": "Mature",
+   "need": "Comfort",
+   "description": "A cream with Meadowfoam Seed Oil and a silky glide. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Meadowfoam Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 880,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1514,
+     "stock": true
+    }
+   ],
+   "related": [
+    26,
+    33
+   ]
+  },
+  {
+   "id": 26,
+   "name": "Velvet Sand Cream",
+   "category": "Moisturise",
+   "skin": "Sensitive",
+   "need": "Comfort",
+   "description": "A cream with Argan Oil and a barely there layer. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Argan Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 910,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1565,
+     "stock": true
+    }
+   ],
+   "related": [
+    27,
+    34
+   ]
+  },
+  {
+   "id": 27,
+   "name": "Marsh Cloud Cream",
+   "category": "Moisturise",
+   "skin": "Dry",
+   "need": "Comfort",
+   "description": "A cream with Apricot Kernel Oil and a soft matte touch. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Apricot Kernel Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 940,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1617,
+     "stock": true
+    }
+   ],
+   "related": [
+    28,
+    35
+   ]
+  },
+  {
+   "id": 28,
+   "name": "Cotton Moon Cream",
+   "category": "Moisturise",
+   "skin": "Normal",
+   "need": "Comfort",
+   "description": "A cream with Ricinus Communis Seed Oil and a plush finish. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Ricinus Communis Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 970,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1668,
+     "stock": true
+    }
+   ],
+   "related": [
+    29,
+    36
+   ]
+  },
+  {
+   "id": 29,
+   "name": "Butter Shell Cream",
+   "category": "Moisturise",
+   "skin": "Combination",
+   "need": "Comfort",
+   "description": "A cream with Caprylic/Capric Triglyceride and a smooth cushion. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Caprylic/Capric Triglyceride, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 1000,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1720,
+     "stock": true
+    }
+   ],
+   "related": [
+    30,
+    37
+   ]
+  },
+  {
+   "id": 30,
+   "name": "Mist Bank Cream",
+   "category": "Moisturise",
+   "skin": "Oily",
+   "need": "Comfort",
+   "description": "A cream with Dimethicone and a dewy sheen. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 1030,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1772,
+     "stock": true
+    }
+   ],
+   "related": [
+    31,
+    38
+   ]
+  },
+  {
+   "id": 31,
+   "name": "Paper Silk Cream",
+   "category": "Moisturise",
+   "skin": "Mature",
+   "need": "Comfort",
+   "description": "A cream with Coco Caprylate and a melting texture. The last layer in an evening routine.",
+   "ingredients": "Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Coco Caprylate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Press a small amount over face and neck after serum.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Use clean hands.",
+   "variants": [
+    {
+     "size": "50 ml",
+     "price": 1060,
+     "stock": true
+    },
+    {
+     "size": "100 ml",
+     "price": 1823,
+     "stock": true
+    }
+   ],
+   "related": [
+    24,
+    39
+   ]
+  },
+  {
+   "id": 32,
+   "name": "Day Canopy Day Fluid",
+   "category": "Sun care",
+   "skin": "Mature",
+   "need": "Light layers",
+   "description": "A day fluid with Silica and a satin veil. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Silica, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 740,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1273,
+     "stock": true
+    }
+   ],
+   "related": [
+    33,
+    40
+   ]
+  },
+  {
+   "id": 33,
+   "name": "Beach Linen Day Fluid",
+   "category": "Sun care",
+   "skin": "Sensitive",
+   "need": "Light layers",
+   "description": "A day fluid with Mica and a silky glide. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Mica, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 770,
+     "stock": false
+    },
+    {
+     "size": "80 ml",
+     "price": 1324,
+     "stock": true
+    }
+   ],
+   "related": [
+    34,
+    41
+   ]
+  },
+  {
+   "id": 34,
+   "name": "Noon Shade Day Fluid",
+   "category": "Sun care",
+   "skin": "Dry",
+   "need": "Light layers",
+   "description": "A day fluid with Kaolin and a barely there layer. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Kaolin, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 800,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1376,
+     "stock": true
+    }
+   ],
+   "related": [
+    35,
+    42
+   ]
+  },
+  {
+   "id": 35,
+   "name": "Open Sky Day Fluid",
+   "category": "Sun care",
+   "skin": "Normal",
+   "need": "Light layers",
+   "description": "A day fluid with Rice Starch and a soft matte touch. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Rice Starch, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 830,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1428,
+     "stock": true
+    }
+   ],
+   "related": [
+    36,
+    43
+   ]
+  },
+  {
+   "id": 36,
+   "name": "Ray Milk Day Fluid",
+   "category": "Sun care",
+   "skin": "Combination",
+   "need": "Light layers",
+   "description": "A day fluid with Corn Starch and a plush finish. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Corn Starch, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 860,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1479,
+     "stock": true
+    },
+    {
+     "size": "120 ml",
+     "price": 2098,
+     "stock": true
+    }
+   ],
+   "related": [
+    37,
+    44
+   ]
+  },
+  {
+   "id": 37,
+   "name": "Solar Clay Day Fluid",
+   "category": "Sun care",
+   "skin": "Oily",
+   "need": "Light layers",
+   "description": "A day fluid with Tapioca Starch and a smooth cushion. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Tapioca Starch, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 890,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1531,
+     "stock": true
+    }
+   ],
+   "related": [
+    38,
+    45
+   ]
+  },
+  {
+   "id": 38,
+   "name": "Light Sail Day Fluid",
+   "category": "Sun care",
+   "skin": "Mature",
+   "need": "Light layers",
+   "description": "A day fluid with Boron Nitride and a dewy sheen. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Boron Nitride, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 920,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1582,
+     "stock": true
+    }
+   ],
+   "related": [
+    39,
+    46
+   ]
+  },
+  {
+   "id": 39,
+   "name": "Morning Arc Day Fluid",
+   "category": "Sun care",
+   "skin": "Sensitive",
+   "need": "Light layers",
+   "description": "A day fluid with Calcium Carbonate and a melting texture. Designed to sit under makeup.",
+   "ingredients": "Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Calcium Carbonate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. No tested UV protection.",
+   "variants": [
+    {
+     "size": "40 ml",
+     "price": 950,
+     "stock": true
+    },
+    {
+     "size": "80 ml",
+     "price": 1634,
+     "stock": true
+    }
+   ],
+   "related": [
+    32,
+    47
+   ]
+  },
+  {
+   "id": 40,
+   "name": "Salt Garden Body Milk",
+   "category": "Body",
+   "skin": "Sensitive",
+   "need": "Smoothness",
+   "description": "A body milk with Jojoba Seed Oil and a satin veil. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Jojoba Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 710,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1221,
+     "stock": true
+    }
+   ],
+   "related": [
+    41,
+    0
+   ]
+  },
+  {
+   "id": 41,
+   "name": "Satin Wood Body Milk",
+   "category": "Body",
+   "skin": "Dry",
+   "need": "Smoothness",
+   "description": "A body milk with Meadowfoam Seed Oil and a silky glide. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Meadowfoam Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 740,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1273,
+     "stock": true
+    }
+   ],
+   "related": [
+    42,
+    1
+   ]
+  },
+  {
+   "id": 42,
+   "name": "Golden Reed Body Milk",
+   "category": "Body",
+   "skin": "Normal",
+   "need": "Smoothness",
+   "description": "A body milk with Argan Oil and a barely there layer. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Argan Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 770,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1324,
+     "stock": true
+    }
+   ],
+   "related": [
+    43,
+    2
+   ]
+  },
+  {
+   "id": 43,
+   "name": "Dusk Orchard Body Milk",
+   "category": "Body",
+   "skin": "Combination",
+   "need": "Smoothness",
+   "description": "A body milk with Apricot Kernel Oil and a soft matte touch. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Apricot Kernel Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 800,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1376,
+     "stock": true
+    }
+   ],
+   "related": [
+    44,
+    3
+   ]
+  },
+  {
+   "id": 44,
+   "name": "Soft Bark Body Milk",
+   "category": "Body",
+   "skin": "Oily",
+   "need": "Smoothness",
+   "description": "A body milk with Ricinus Communis Seed Oil and a plush finish. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Ricinus Communis Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 830,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1428,
+     "stock": true
+    }
+   ],
+   "related": [
+    45,
+    4
+   ]
+  },
+  {
+   "id": 45,
+   "name": "Sea Cotton Body Milk",
+   "category": "Body",
+   "skin": "Mature",
+   "need": "Smoothness",
+   "description": "A body milk with Caprylic/Capric Triglyceride and a smooth cushion. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Caprylic/Capric Triglyceride, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 860,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1479,
+     "stock": true
+    }
+   ],
+   "related": [
+    46,
+    5
+   ]
+  },
+  {
+   "id": 46,
+   "name": "Honey Vale Body Milk",
+   "category": "Body",
+   "skin": "Sensitive",
+   "need": "Smoothness",
+   "description": "A body milk with Dimethicone and a dewy sheen. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Dimethicone, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 890,
+     "stock": false
+    },
+    {
+     "size": "300 ml",
+     "price": 1531,
+     "stock": true
+    }
+   ],
+   "related": [
+    47,
+    6
+   ]
+  },
+  {
+   "id": 47,
+   "name": "Warm Moss Body Milk",
+   "category": "Body",
+   "skin": "Dry",
+   "need": "Smoothness",
+   "description": "A body milk with Coco Caprylate and a melting texture. For arms, legs and everything in between.",
+   "ingredients": "Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Coco Caprylate, Phenoxyethanol, Ethylhexylglycerin",
+   "use": "Massage over dry areas of the body after a shower.",
+   "caution": "External use only. Avoid eyes. Stop if irritation occurs. Avoid broken skin.",
+   "variants": [
+    {
+     "size": "150 ml",
+     "price": 920,
+     "stock": true
+    },
+    {
+     "size": "300 ml",
+     "price": 1582,
+     "stock": true
+    }
+   ],
+   "related": [
+    40,
+    7
+   ]
+  }
+ ],
+ "categories": [
+  "Lip",
+  "Cleanse",
+  "Serum",
+  "Moisturise",
+  "Sun care",
+  "Body"
+ ],
+ "skins": [
+  "Dry",
+  "Normal",
+  "Combination",
+  "Oily",
+  "Mature",
+  "Sensitive"
+ ],
+ "needs": [
+  "Softness",
+  "Cleansing",
+  "Hydration",
+  "Comfort",
+  "Light layers",
+  "Smoothness"
+ ],
+ "bundles": [
+  {
+   "name": "Sink Side",
+   "ids": [
+    0,
+    9
+   ]
+  },
+  {
+   "name": "Last Light",
+   "ids": [
+    4,
+    13
+   ]
+  },
+  {
+   "name": "Morning Walk",
+   "ids": [
+    8,
+    17
+   ]
+  },
+  {
+   "name": "Travel Pair",
+   "ids": [
+    12,
+    21
+   ]
+  },
+  {
+   "name": "Sunday Bath",
+   "ids": [
+    16,
+    25
+   ]
+  },
+  {
+   "name": "Dew Layers",
+   "ids": [
+    20,
+    29
+   ]
+  },
+  {
+   "name": "Bedside Table",
+   "ids": [
+    24,
+    33
+   ]
+  },
+  {
+   "name": "First Rinse",
+   "ids": [
+    28,
+    37
+   ]
+  },
+  {
+   "name": "Silk Finish",
+   "ids": [
+    32,
+    41
+   ]
+  },
+  {
+   "name": "Warm Weather",
+   "ids": [
+    36,
+    45
+   ]
+  },
+  {
+   "name": "Weekender",
+   "ids": [
+    40,
+    1
+   ]
+  },
+  {
+   "name": "After Swim",
+   "ids": [
+    44,
+    5
+   ]
+  }
+ ],
+ "collections": [
+  {
+   "name": "The satin edit",
+   "ids": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40
+   ]
+  },
+  {
+   "name": "Silk layers",
+   "ids": [
+    1,
+    9,
+    17,
+    25,
+    33,
+    41
+   ]
+  },
+  {
+   "name": "Barely there",
+   "ids": [
+    2,
+    10,
+    18,
+    26,
+    34,
+    42
+   ]
+  },
+  {
+   "name": "Matte rituals",
+   "ids": [
+    3,
+    11,
+    19,
+    27,
+    35,
+    43
+   ]
+  },
+  {
+   "name": "Plush textures",
+   "ids": [
+    4,
+    12,
+    20,
+    28,
+    36,
+    44
+   ]
+  },
+  {
+   "name": "Cushion care",
+   "ids": [
+    5,
+    13,
+    21,
+    29,
+    37,
+    45
+   ]
+  },
+  {
+   "name": "Dewy finishes",
+   "ids": [
+    6,
+    14,
+    22,
+    30,
+    38,
+    46
+   ]
+  },
+  {
+   "name": "Melting textures",
+   "ids": [
+    7,
+    15,
+    23,
+    31,
+    39,
+    47
+   ]
+  }
+ ]
+}

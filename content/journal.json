@@ -1,0 +1,696 @@
+{
+ "guides": [
+  {
+   "title": "At the basin · Cloud Rinse Cleanser",
+   "body": "Start at the sink with clean hands. Dampen the face before reaching for a rinse-off formula. Rinse your hairline last. It is easy to miss a little foam near the temples when leaning over the basin. A cleanser with Coco Glucoside and a satin veil. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Milk River Cleanser for cleansing.",
+   "ids": [
+    8,
+    9
+   ]
+  },
+  {
+   "title": "At the basin · Milk River Cleanser",
+   "body": "Start at the sink with clean hands. Dampen the face before reaching for a rinse-off formula. A damp flannel can catch drips at your wrists. Give it a good rinse and hang it open between washes. A cleanser with Decyl Glucoside and a silky glide. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Quiet Foam Cleanser for cleansing.",
+   "ids": [
+    9,
+    10
+   ]
+  },
+  {
+   "title": "At the basin · Quiet Foam Cleanser",
+   "body": "Start at the sink with clean hands. Dampen the face before reaching for a rinse-off formula. Turn off the tap while massaging cleanser. A few drops in your palms are enough to start working up a lather. A cleanser with Lauryl Glucoside and a barely there layer. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Tea Shore Cleanser for cleansing.",
+   "ids": [
+    10,
+    11
+   ]
+  },
+  {
+   "title": "At the basin · Tea Shore Cleanser",
+   "body": "Start at the sink with clean hands. Dampen the face before reaching for a rinse-off formula. Make room for a dry towel before washing. Pat gently with the flat of the cloth instead of rubbing with a corner. A cleanser with Sodium Cocoyl Isethionate and a soft matte touch. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Rice Rain Cleanser for cleansing.",
+   "ids": [
+    11,
+    12
+   ]
+  },
+  {
+   "title": "At the basin · Rice Rain Cleanser",
+   "body": "Start at the sink with clean hands. Dampen the face before reaching for a rinse-off formula. To judge how much cleanser you need, start with one pump. Add water before deciding whether to add more. A cleanser with Cocamidopropyl Betaine and a plush finish. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Pale Stone Cleanser for cleansing.",
+   "ids": [
+    12,
+    13
+   ]
+  },
+  {
+   "title": "Layer by layer · Pale Stone Cleanser",
+   "body": "Leave space between layers. If a cream rolls into little beads, try using less of the layer underneath. Separate your rinse-off products from leave-on bottles. A shallow tray on either side of the tap gives each a home. A cleanser with Sodium Lauroyl Sarcosinate and a smooth cushion. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Amber Wash Cleanser for cleansing.",
+   "ids": [
+    13,
+    14
+   ]
+  },
+  {
+   "title": "Layer by layer · Amber Wash Cleanser",
+   "body": "Leave space between layers. If a cream rolls into little beads, try using less of the layer underneath. Give watery layers a moment to settle before reaching for oils. Try pressing with your palms instead of sweeping sideways. A cleanser with Disodium Cocoamphodiacetate and a dewy sheen. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Linen Dew Cleanser for cleansing.",
+   "ids": [
+    14,
+    15
+   ]
+  },
+  {
+   "title": "Layer by layer · Linen Dew Cleanser",
+   "body": "Leave space between layers. If a cream rolls into little beads, try using less of the layer underneath. If two textures clash, try one in the morning and the other at night. Keep the rest of your routine familiar. A cleanser with Sodium Methyl Cocoyl Taurate and a melting texture. Made for a short rinse at the sink. Massage onto wet skin and rinse thoroughly. The smaller size holds 100 ml. Compare with Dew Reserve Serum for hydration.",
+   "ids": [
+    15,
+    16
+   ]
+  },
+  {
+   "title": "Layer by layer · Dew Reserve Serum",
+   "body": "Leave space between layers. If a cream rolls into little beads, try using less of the layer underneath. A dropper gives you control over quantity. Dispense into your palm and keep the tip away from your face. A serum with Glycerin and a satin veil. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Copper Dawn Serum for hydration.",
+   "ids": [
+    16,
+    17
+   ]
+  },
+  {
+   "title": "Layer by layer · Copper Dawn Serum",
+   "body": "Leave space between layers. If a cream rolls into little beads, try using less of the layer underneath. Build from the centre of the face outwards. Check the edges around the nose where thicker products collect. A serum with Propanediol and a silky glide. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Water Thread Serum for hydration.",
+   "ids": [
+    17,
+    18
+   ]
+  },
+  {
+   "title": "Clean tools · Water Thread Serum",
+   "body": "Set aside a clean spoon for jars. Wash it after each scoop and dry it before putting it away. Wash the tray underneath your bottles when you clean the sink. Let it dry fully before returning the bottles. A serum with Sodium Hyaluronate and a barely there layer. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Pear Nectar Serum for hydration.",
+   "ids": [
+    18,
+    19
+   ]
+  },
+  {
+   "title": "Clean tools · Pear Nectar Serum",
+   "body": "Set aside a clean spoon for jars. Wash it after each scoop and dry it before putting it away. Wipe the neck of a pump with a clean tissue. Dried product can make the next pump come out sideways. A serum with Betaine and a soft matte touch. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Silver Mist Serum for hydration.",
+   "ids": [
+    19,
+    20
+   ]
+  },
+  {
+   "title": "Clean tools · Silver Mist Serum",
+   "body": "Set aside a clean spoon for jars. Wash it after each scoop and dry it before putting it away. Label your travel pots with the product and date. Avoid topping up a pot that still contains an older batch. A serum with Sodium PCA and a plush finish. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Moss Light Serum for hydration.",
+   "ids": [
+    20,
+    21
+   ]
+  },
+  {
+   "title": "Clean tools · Moss Light Serum",
+   "body": "Set aside a clean spoon for jars. Wash it after each scoop and dry it before putting it away. Keep the inside of the cap clean. Set it on its outer surface while you dispense a product. A serum with Panthenol and a smooth cushion. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Glass Tide Serum for hydration.",
+   "ids": [
+    21,
+    22
+   ]
+  },
+  {
+   "title": "Clean tools · Glass Tide Serum",
+   "body": "Set aside a clean spoon for jars. Wash it after each scoop and dry it before putting it away. Use a separate cloth for drying tools. A tightly folded damp towel takes longer to dry than one hung flat. A serum with Sorbitol and a dewy sheen. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Even Ember Serum for hydration.",
+   "ids": [
+    22,
+    23
+   ]
+  },
+  {
+   "title": "Packing light · Even Ember Serum",
+   "body": "Pack by frequency of use. Keep daily essentials in a smaller pouch and leave occasional extras at home. Check every cap before packing. A reusable pouch keeps spills away from the rest of your luggage. A serum with Trehalose and a melting texture. A light step between washing and cream. Pat two drops onto clean skin before moisturiser. The smaller size holds 30 ml. Compare with Still Water Cream for comfort.",
+   "ids": [
+    23,
+    24
+   ]
+  },
+  {
+   "title": "Packing light · Still Water Cream",
+   "body": "Pack by frequency of use. Keep daily essentials in a smaller pouch and leave occasional extras at home. Pack a familiar routine in the order you use it. Put the first evening’s essentials near the top of the bag. A cream with Jojoba Seed Oil and a satin veil. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Oat Cushion Cream for comfort.",
+   "ids": [
+    24,
+    25
+   ]
+  },
+  {
+   "title": "Packing light · Oat Cushion Cream",
+   "body": "Pack by frequency of use. Keep daily essentials in a smaller pouch and leave occasional extras at home. A small jar may suit occasional use. Compare the footprint of its lid with the opening of your travel bag. A cream with Meadowfoam Seed Oil and a silky glide. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Velvet Sand Cream for comfort.",
+   "ids": [
+    25,
+    26
+   ]
+  },
+  {
+   "title": "Packing light · Velvet Sand Cream",
+   "body": "Pack by frequency of use. Keep daily essentials in a smaller pouch and leave occasional extras at home. Keep the original ingredient list handy on trips. Photograph the back of the bottle before leaving home. A cream with Argan Oil and a barely there layer. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Marsh Cloud Cream for comfort.",
+   "ids": [
+    26,
+    27
+   ]
+  },
+  {
+   "title": "Packing light · Marsh Cloud Cream",
+   "body": "Pack by frequency of use. Keep daily essentials in a smaller pouch and leave occasional extras at home. Wrap a glass bottle in a soft cloth. Place it in the middle of your luggage away from hard edges. A cream with Apricot Kernel Oil and a soft matte touch. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Cotton Moon Cream for comfort.",
+   "ids": [
+    27,
+    28
+   ]
+  },
+  {
+   "title": "Shelf notes · Cotton Moon Cream",
+   "body": "Keep bottles away from sunny windows. A shaded shelf also makes it easier to read the labels. Keep labels facing out. Put the shortest jars at the front so you can see which one is running low. A cream with Ricinus Communis Seed Oil and a plush finish. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Butter Shell Cream for comfort.",
+   "ids": [
+    28,
+    29
+   ]
+  },
+  {
+   "title": "Shelf notes · Butter Shell Cream",
+   "body": "Keep bottles away from sunny windows. A shaded shelf also makes it easier to read the labels. Move an open bottle to the front when buying a replacement. Finish one before opening the next. A cream with Caprylic/Capric Triglyceride and a smooth cushion. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Mist Bank Cream for comfort.",
+   "ids": [
+    29,
+    30
+   ]
+  },
+  {
+   "title": "Shelf notes · Mist Bank Cream",
+   "body": "Keep bottles away from sunny windows. A shaded shelf also makes it easier to read the labels. A shallow washable tray catches rings from damp jars. Leave space between bottles so air can circulate. A cream with Dimethicone and a dewy sheen. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Paper Silk Cream for comfort.",
+   "ids": [
+    30,
+    31
+   ]
+  },
+  {
+   "title": "Shelf notes · Paper Silk Cream",
+   "body": "Keep bottles away from sunny windows. A shaded shelf also makes it easier to read the labels. Keep a separate place for occasional extras. Daily products are easier to find when the counter is quiet. A cream with Coco Caprylate and a melting texture. The last layer in an evening routine. Press a small amount over face and neck after serum. The smaller size holds 50 ml. Compare with Day Canopy Day Fluid for light layers.",
+   "ids": [
+    31,
+    32
+   ]
+  },
+  {
+   "title": "Shelf notes · Day Canopy Day Fluid",
+   "body": "Keep bottles away from sunny windows. A shaded shelf also makes it easier to read the labels. Try sorting by the time of day you reach for a formula. Mark the lid with a small dot for evening use. A day fluid with Silica and a satin veil. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Beach Linen Day Fluid for light layers.",
+   "ids": [
+    32,
+    33
+   ]
+  },
+  {
+   "title": "Playing with finish · Beach Linen Day Fluid",
+   "body": "Look at finishes together. A dewy last layer can change how a matte base looks. Check a finish in indirect daylight. Bathroom downlights can make even a soft sheen look glossy. A day fluid with Mica and a silky glide. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Noon Shade Day Fluid for light layers.",
+   "ids": [
+    33,
+    34
+   ]
+  },
+  {
+   "title": "Playing with finish · Noon Shade Day Fluid",
+   "body": "Look at finishes together. A dewy last layer can change how a matte base looks. Try a smaller amount on the forehead if you prefer less shine there. Different areas can wear the same cream differently. A day fluid with Kaolin and a barely there layer. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Open Sky Day Fluid for light layers.",
+   "ids": [
+    34,
+    35
+   ]
+  },
+  {
+   "title": "Playing with finish · Open Sky Day Fluid",
+   "body": "Look at finishes together. A dewy last layer can change how a matte base looks. Compare two textures on separate days using the same base. Notice the feel once each has settled. A day fluid with Rice Starch and a soft matte touch. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Ray Milk Day Fluid for light layers.",
+   "ids": [
+    35,
+    36
+   ]
+  },
+  {
+   "title": "Playing with finish · Ray Milk Day Fluid",
+   "body": "Look at finishes together. A dewy last layer can change how a matte base looks. The order of makeup and cream changes the finish. Let your cream settle before picking up a brush. A day fluid with Corn Starch and a plush finish. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Solar Clay Day Fluid for light layers.",
+   "ids": [
+    36,
+    37
+   ]
+  },
+  {
+   "title": "Playing with finish · Solar Clay Day Fluid",
+   "body": "Look at finishes together. A dewy last layer can change how a matte base looks. A velvety finish and a light texture are different things. Read both the description and the format before choosing. A day fluid with Tapioca Starch and a smooth cushion. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Light Sail Day Fluid for light layers.",
+   "ids": [
+    37,
+    38
+   ]
+  },
+  {
+   "title": "Evening edits · Light Sail Day Fluid",
+   "body": "Plan your evening routine backwards from the cream. Put the products in order on a tray. Move a lip balm next to your bedside book. A familiar cue makes the final step easier to remember. A day fluid with Boron Nitride and a dewy sheen. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Morning Arc Day Fluid for light layers.",
+   "ids": [
+    38,
+    39
+   ]
+  },
+  {
+   "title": "Evening edits · Morning Arc Day Fluid",
+   "body": "Plan your evening routine backwards from the cream. Put the products in order on a tray. For a shorter evening, keep the rinse and cream and leave optional layers for a less hurried night. A day fluid with Calcium Carbonate and a melting texture. Designed to sit under makeup. Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection. The smaller size holds 40 ml. Compare with Salt Garden Body Milk for smoothness.",
+   "ids": [
+    39,
+    40
+   ]
+  },
+  {
+   "title": "Evening edits · Salt Garden Body Milk",
+   "body": "Plan your evening routine backwards from the cream. Put the products in order on a tray. If a jar feels awkward with damp hands, open it before dispensing your earlier layers. Close it after use. A body milk with Jojoba Seed Oil and a satin veil. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Satin Wood Body Milk for smoothness.",
+   "ids": [
+    40,
+    41
+   ]
+  },
+  {
+   "title": "Evening edits · Satin Wood Body Milk",
+   "body": "Plan your evening routine backwards from the cream. Put the products in order on a tray. Make a note of the textures you look forward to using. Use that list when it is time to replace an empty jar. A body milk with Meadowfoam Seed Oil and a silky glide. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Golden Reed Body Milk for smoothness.",
+   "ids": [
+    41,
+    42
+   ]
+  },
+  {
+   "title": "Evening edits · Golden Reed Body Milk",
+   "body": "Plan your evening routine backwards from the cream. Put the products in order on a tray. Keep the final bottle within reach of the shower. Dry your hands before handling a slippery container. A body milk with Argan Oil and a barely there layer. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Dusk Orchard Body Milk for smoothness.",
+   "ids": [
+    42,
+    43
+   ]
+  },
+  {
+   "title": "Choosing a size · Dusk Orchard Body Milk",
+   "body": "Compare the amount you actually finish with the size on the label before buying a larger bottle. Divide the price by the labelled volume to compare sizes of the same formula. Keep grams and millilitres separate. A body milk with Apricot Kernel Oil and a soft matte touch. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Soft Bark Body Milk for smoothness.",
+   "ids": [
+    43,
+    44
+   ]
+  },
+  {
+   "title": "Choosing a size · Soft Bark Body Milk",
+   "body": "Compare the amount you actually finish with the size on the label before buying a larger bottle. Mark the date you open a bottle. When it runs out you will know roughly how long that size lasts in your routine. A body milk with Ricinus Communis Seed Oil and a plush finish. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Sea Cotton Body Milk for smoothness.",
+   "ids": [
+    44,
+    45
+   ]
+  },
+  {
+   "title": "Choosing a size · Sea Cotton Body Milk",
+   "body": "Compare the amount you actually finish with the size on the label before buying a larger bottle. For a shared bathroom, give each person a pump bottle or their own jar. Leave room to see the labels. A body milk with Caprylic/Capric Triglyceride and a smooth cushion. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Honey Vale Body Milk for smoothness.",
+   "ids": [
+    45,
+    46
+   ]
+  },
+  {
+   "title": "Choosing a size · Honey Vale Body Milk",
+   "body": "Compare the amount you actually finish with the size on the label before buying a larger bottle. Think about how often you travel before choosing the largest format. A compact bottle may earn its place more easily. A body milk with Dimethicone and a dewy sheen. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Warm Moss Body Milk for smoothness.",
+   "ids": [
+    46,
+    47
+   ]
+  },
+  {
+   "title": "Choosing a size · Warm Moss Body Milk",
+   "body": "Compare the amount you actually finish with the size on the label before buying a larger bottle. Look at the pump as well as the volume. Count how many pumps you actually use during a typical week. A body milk with Coco Caprylate and a melting texture. For arms, legs and everything in between. Massage over dry areas of the body after a shower. The smaller size holds 150 ml. Compare with Cloud Rinse Cleanser for cleansing.",
+   "ids": [
+    47,
+    8
+   ]
+  }
+ ],
+ "routines": [
+  {
+   "skin": "Dry",
+   "ids": [
+    13,
+    20,
+    27
+   ]
+  },
+  {
+   "skin": "Normal",
+   "ids": [
+    8,
+    21,
+    28
+   ]
+  },
+  {
+   "skin": "Combination",
+   "ids": [
+    9,
+    16,
+    29
+   ]
+  },
+  {
+   "skin": "Oily",
+   "ids": [
+    10,
+    17,
+    24
+   ]
+  },
+  {
+   "skin": "Mature",
+   "ids": [
+    11,
+    18,
+    25
+   ]
+  },
+  {
+   "skin": "Sensitive",
+   "ids": [
+    12,
+    19,
+    26
+   ]
+  }
+ ],
+ "glossary": [
+  {
+   "name": "Glycerin",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Propanediol",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Sodium Hyaluronate",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Betaine",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Sodium PCA",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Panthenol",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Sorbitol",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Trehalose",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Urea",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Xylitol",
+   "role": "Draws water into the formula or outer skin"
+  },
+  {
+   "name": "Squalane",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Sunflower Seed Oil",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Jojoba Seed Oil",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Meadowfoam Seed Oil",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Argan Oil",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Apricot Kernel Oil",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Ricinus Communis Seed Oil",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Caprylic/Capric Triglyceride",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Dimethicone",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Coco Caprylate",
+   "role": "Adds slip to a cream or oil"
+  },
+  {
+   "name": "Shea Butter",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Cocoa Butter",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Candelilla Wax",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Cetyl Alcohol",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Cetearyl Alcohol",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Beeswax",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Carnauba Wax",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Rice Bran Wax",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Mango Butter",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Stearyl Alcohol",
+   "role": "Adds structure and body to rich textures"
+  },
+  {
+   "name": "Glyceryl Stearate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Polyglyceryl-3 Polyricinoleate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Lecithin",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Polysorbate 20",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Cetearyl Glucoside",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Sorbitan Stearate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "PEG-100 Stearate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Potassium Cetyl Phosphate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Sucrose Stearate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Sorbitan Olivate",
+   "role": "Helps oil and water stay mixed"
+  },
+  {
+   "name": "Coco Glucoside",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Decyl Glucoside",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Lauryl Glucoside",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Sodium Cocoyl Isethionate",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Cocamidopropyl Betaine",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Sodium Lauroyl Sarcosinate",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Disodium Cocoamphodiacetate",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Sodium Methyl Cocoyl Taurate",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Sodium Cocoyl Glutamate",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Caprylyl Glucoside",
+   "role": "Helps lift oils during rinsing"
+  },
+  {
+   "name": "Xanthan Gum",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Carbomer",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Guar Gum",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Cellulose Gum",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Hydroxyethylcellulose",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Sclerotium Gum",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Gellan Gum",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Acacia Gum",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Agar",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Carrageenan",
+   "role": "Changes viscosity and suspension"
+  },
+  {
+   "name": "Phenoxyethanol",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Ethylhexylglycerin",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Sodium Benzoate",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Potassium Sorbate",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Tocopherol",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Disodium EDTA",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Citric Acid",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Sodium Citrate",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Benzyl Alcohol",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Caprylyl Glycol",
+   "role": "Supports preservation or formula stability"
+  },
+  {
+   "name": "Zinc Oxide",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Titanium Dioxide",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Silica",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Mica",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Kaolin",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Rice Starch",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Corn Starch",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Tapioca Starch",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Boron Nitride",
+   "role": "Contributes a powdery feel or opacity"
+  },
+  {
+   "name": "Calcium Carbonate",
+   "role": "Contributes a powdery feel or opacity"
+  }
+ ]
+}

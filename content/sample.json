@@ -1,0 +1,2002 @@
+[
+ {
+  "id": "sample0",
+  "tag": "sample",
+  "q": "Is there a store in district 1?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 96
+ },
+ {
+  "id": "sample1",
+  "tag": "sample",
+  "q": "How much does shipping cost?",
+  "a": "Standard shipping costs ₹60 below ₹999 and is free from ₹999.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 207
+ },
+ {
+  "id": "sample2",
+  "tag": "sample",
+  "q": "When will you dispatch?",
+  "a": "Allow 1–2 business days for dispatch.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 502
+ },
+ {
+  "id": "sample3",
+  "tag": "sample",
+  "q": "How long does delivery take?",
+  "a": "Standard delivery takes 3–7 business days after dispatch.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 789
+ },
+ {
+  "id": "sample4",
+  "tag": "sample",
+  "q": "Do you offer express shipping?",
+  "a": "Express shipping is unavailable.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 800
+ },
+ {
+  "id": "sample5",
+  "tag": "sample",
+  "q": "How do I track an order?",
+  "a": "Track a parcel with its order number and matching sample email.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 220
+ },
+ {
+  "id": "sample6",
+  "tag": "sample",
+  "q": "Is there a store in district 7?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 442
+ },
+ {
+  "id": "sample7",
+  "tag": "sample",
+  "q": "Please check my parcel K10008 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 719
+ },
+ {
+  "id": "sample8",
+  "tag": "sample",
+  "q": "What if my parcel arrives damaged?",
+  "a": "Report damage within 48 hours of delivery.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 277
+ },
+ {
+  "id": "sample9",
+  "tag": "sample",
+  "q": "Do I need the box?",
+  "a": "Keep the original box for collection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 749
+ },
+ {
+  "id": "sample10",
+  "tag": "sample",
+  "q": "What does return pickup cost?",
+  "a": "Return pickup is free.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 865
+ },
+ {
+  "id": "sample11",
+  "tag": "sample",
+  "q": "Can I exchange my purchase?",
+  "a": "Exchanges are unavailable.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 611
+ },
+ {
+  "id": "sample12",
+  "tag": "sample",
+  "q": "Is there a store in district 13?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 480
+ },
+ {
+  "id": "sample13",
+  "tag": "sample",
+  "q": "How long do refunds take?",
+  "a": "Allow 5–7 business days after approval for a refund.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 909
+ },
+ {
+  "id": "sample14",
+  "tag": "sample",
+  "q": "Please check my parcel K10015 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 714
+ },
+ {
+  "id": "sample15",
+  "tag": "sample",
+  "q": "When are returns inspected?",
+  "a": "Inspection happens before approval.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 338
+ },
+ {
+  "id": "sample16",
+  "tag": "sample",
+  "q": "How do I cancel?",
+  "a": "Cancel before dispatch through Contact.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 778
+ },
+ {
+  "id": "sample17",
+  "tag": "sample",
+  "q": "Can I cancel after dispatch?",
+  "a": "After dispatch, follow the returns policy.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 647
+ },
+ {
+  "id": "sample18",
+  "tag": "sample",
+  "q": "Is there a store in district 19?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 909
+ },
+ {
+  "id": "sample19",
+  "tag": "sample",
+  "q": "What information should I avoid sharing?",
+  "a": "Do not type personal or health details. Use only sample order emails.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 247
+ },
+ {
+  "id": "sample20",
+  "tag": "sample",
+  "q": "Does Google process chat messages?",
+  "a": "In AI mode messages go to Google’s Gemini API. Free-tier content may be used to improve Google products.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 190
+ },
+ {
+  "id": "sample21",
+  "tag": "sample",
+  "q": "Please check my parcel K10022 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 627
+ },
+ {
+  "id": "sample22",
+  "tag": "sample",
+  "q": "What does support store?",
+  "a": "Support stores messages, replies, feedback and timing for quality checks. An administrator can erase all logs.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 656
+ },
+ {
+  "id": "sample23",
+  "tag": "sample",
+  "q": "Are taxes included?",
+  "a": "All prices are in Indian rupees and include taxes.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 618
+ },
+ {
+  "id": "sample24",
+  "tag": "sample",
+  "q": "Is there a store in district 25?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 776
+ },
+ {
+  "id": "sample25",
+  "tag": "sample",
+  "q": "Do I need a card?",
+  "a": "Checkout never collects payment or address details.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 53
+ },
+ {
+  "id": "sample26",
+  "tag": "sample",
+  "q": "Are these medical products?",
+  "a": "Product descriptions are for cosmetic use only.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 641
+ },
+ {
+  "id": "sample27",
+  "tag": "sample",
+  "q": "How can I contact support?",
+  "a": "Use the chat bubble and request a human for a handoff.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 937
+ },
+ {
+  "id": "sample28",
+  "tag": "sample",
+  "q": "Please check my parcel K10029 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 513
+ },
+ {
+  "id": "sample29",
+  "tag": "sample",
+  "q": "What if an item is missing?",
+  "a": "For a missing item, open chat with your sample order number and sample email.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 65
+ },
+ {
+  "id": "sample30",
+  "tag": "sample",
+  "q": "Is there a store in district 31?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 91
+ },
+ {
+  "id": "sample31",
+  "tag": "sample",
+  "q": "What sizes are listed for Petal Veil Lip Balm?",
+  "a": "Petal Veil Lip Balm — 8 g and 16 g and 24 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 169
+ },
+ {
+  "id": "sample32",
+  "tag": "sample",
+  "q": "What is in Petal Veil Lip Balm?",
+  "a": "Petal Veil Lip Balm — Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Squalane, Tocopherol",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 873
+ },
+ {
+  "id": "sample33",
+  "tag": "sample",
+  "q": "How do I use Fig Silk Lip Balm?",
+  "a": "Fig Silk Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 559
+ },
+ {
+  "id": "sample34",
+  "tag": "sample",
+  "q": "What sizes are listed for Fig Silk Lip Balm?",
+  "a": "Fig Silk Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 702
+ },
+ {
+  "id": "sample35",
+  "tag": "sample",
+  "q": "Please check my parcel K10036 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 566
+ },
+ {
+  "id": "sample36",
+  "tag": "sample",
+  "q": "Is there a store in district 37?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 265
+ },
+ {
+  "id": "sample37",
+  "tag": "sample",
+  "q": "What is in Bare Apricot Lip Balm?",
+  "a": "Bare Apricot Lip Balm — Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Jojoba Seed Oil, Tocopherol",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 427
+ },
+ {
+  "id": "sample38",
+  "tag": "sample",
+  "q": "How do I use Cocoa Drift Lip Balm?",
+  "a": "Cocoa Drift Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 845
+ },
+ {
+  "id": "sample39",
+  "tag": "sample",
+  "q": "What sizes are listed for Cocoa Drift Lip Balm?",
+  "a": "Cocoa Drift Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 903
+ },
+ {
+  "id": "sample40",
+  "tag": "sample",
+  "q": "How do I use Rose Clay Lip Balm?",
+  "a": "Rose Clay Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 292
+ },
+ {
+  "id": "sample41",
+  "tag": "sample",
+  "q": "What sizes are listed for Rose Clay Lip Balm?",
+  "a": "Rose Clay Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 457
+ },
+ {
+  "id": "sample42",
+  "tag": "sample",
+  "q": "Is there a store in district 43?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 802
+ },
+ {
+  "id": "sample43",
+  "tag": "sample",
+  "q": "How do I use Pearl Tea Lip Balm?",
+  "a": "Pearl Tea Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 158
+ },
+ {
+  "id": "sample44",
+  "tag": "sample",
+  "q": "What sizes are listed for Pearl Tea Lip Balm?",
+  "a": "Pearl Tea Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 64
+ },
+ {
+  "id": "sample45",
+  "tag": "sample",
+  "q": "How do I use Soft Plum Lip Balm?",
+  "a": "Soft Plum Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 558
+ },
+ {
+  "id": "sample46",
+  "tag": "sample",
+  "q": "What sizes are listed for Soft Plum Lip Balm?",
+  "a": "Soft Plum Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 872
+ },
+ {
+  "id": "sample47",
+  "tag": "sample",
+  "q": "What is in Soft Plum Lip Balm?",
+  "a": "Soft Plum Lip Balm — Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Tocopherol",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 96
+ },
+ {
+  "id": "sample48",
+  "tag": "sample",
+  "q": "Is there a store in district 49?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 302
+ },
+ {
+  "id": "sample49",
+  "tag": "sample",
+  "q": "Please check my parcel K10050 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 366
+ },
+ {
+  "id": "sample50",
+  "tag": "sample",
+  "q": "How do I use Cloud Rinse Cleanser?",
+  "a": "Cloud Rinse Cleanser — Massage onto wet skin and rinse thoroughly.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 138
+ },
+ {
+  "id": "sample51",
+  "tag": "sample",
+  "q": "What sizes are listed for Cloud Rinse Cleanser?",
+  "a": "Cloud Rinse Cleanser — 100 ml and 200 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 83
+ },
+ {
+  "id": "sample52",
+  "tag": "sample",
+  "q": "What is in Cloud Rinse Cleanser?",
+  "a": "Cloud Rinse Cleanser — Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 558
+ },
+ {
+  "id": "sample53",
+  "tag": "sample",
+  "q": "How do I use Milk River Cleanser?",
+  "a": "Milk River Cleanser — Massage onto wet skin and rinse thoroughly.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 64
+ },
+ {
+  "id": "sample54",
+  "tag": "sample",
+  "q": "Is there a store in district 55?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 571
+ },
+ {
+  "id": "sample55",
+  "tag": "sample",
+  "q": "How do I use Quiet Foam Cleanser?",
+  "a": "Quiet Foam Cleanser — Massage onto wet skin and rinse thoroughly.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 446
+ },
+ {
+  "id": "sample56",
+  "tag": "sample",
+  "q": "Please check my parcel K10057 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 73
+ },
+ {
+  "id": "sample57",
+  "tag": "sample",
+  "q": "What is in Quiet Foam Cleanser?",
+  "a": "Quiet Foam Cleanser — Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Lauryl Glucoside, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 625
+ },
+ {
+  "id": "sample58",
+  "tag": "sample",
+  "q": "How do I use Tea Shore Cleanser?",
+  "a": "Tea Shore Cleanser — Massage onto wet skin and rinse thoroughly.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 774
+ },
+ {
+  "id": "sample59",
+  "tag": "sample",
+  "q": "What sizes are listed for Tea Shore Cleanser?",
+  "a": "Tea Shore Cleanser — 100 ml and 200 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 163
+ },
+ {
+  "id": "sample60",
+  "tag": "sample",
+  "q": "Is there a store in district 61?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 212
+ },
+ {
+  "id": "sample61",
+  "tag": "sample",
+  "q": "What sizes are listed for Rice Rain Cleanser?",
+  "a": "Rice Rain Cleanser — 100 ml and 200 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 152
+ },
+ {
+  "id": "sample62",
+  "tag": "sample",
+  "q": "What is in Rice Rain Cleanser?",
+  "a": "Rice Rain Cleanser — Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Cocamidopropyl Betaine, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 274
+ },
+ {
+  "id": "sample63",
+  "tag": "sample",
+  "q": "Please check my parcel K10064 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 688
+ },
+ {
+  "id": "sample64",
+  "tag": "sample",
+  "q": "What sizes are listed for Pale Stone Cleanser?",
+  "a": "Pale Stone Cleanser — 100 ml and 200 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 136
+ },
+ {
+  "id": "sample65",
+  "tag": "sample",
+  "q": "How do I use Amber Wash Cleanser?",
+  "a": "Amber Wash Cleanser — Massage onto wet skin and rinse thoroughly.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 571
+ },
+ {
+  "id": "sample66",
+  "tag": "sample",
+  "q": "Is there a store in district 67?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 690
+ },
+ {
+  "id": "sample67",
+  "tag": "sample",
+  "q": "What is in Amber Wash Cleanser?",
+  "a": "Amber Wash Cleanser — Aqua, Coco Glucoside, Glycerin, Xanthan Gum, Disodium Cocoamphodiacetate, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 425
+ },
+ {
+  "id": "sample68",
+  "tag": "sample",
+  "q": "How do I use Linen Dew Cleanser?",
+  "a": "Linen Dew Cleanser — Massage onto wet skin and rinse thoroughly.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 76
+ },
+ {
+  "id": "sample69",
+  "tag": "sample",
+  "q": "What sizes are listed for Linen Dew Cleanser?",
+  "a": "Linen Dew Cleanser — 100 ml and 200 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 426
+ },
+ {
+  "id": "sample70",
+  "tag": "sample",
+  "q": "Please check my parcel K10071 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 825
+ },
+ {
+  "id": "sample71",
+  "tag": "sample",
+  "q": "What sizes are listed for Dew Reserve Serum?",
+  "a": "Dew Reserve Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 705
+ },
+ {
+  "id": "sample72",
+  "tag": "sample",
+  "q": "Is there a store in district 73?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 672
+ },
+ {
+  "id": "sample73",
+  "tag": "sample",
+  "q": "How do I use Copper Dawn Serum?",
+  "a": "Copper Dawn Serum — Pat two drops onto clean skin before moisturiser.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 543
+ },
+ {
+  "id": "sample74",
+  "tag": "sample",
+  "q": "What sizes are listed for Copper Dawn Serum?",
+  "a": "Copper Dawn Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 842
+ },
+ {
+  "id": "sample75",
+  "tag": "sample",
+  "q": "How do I use Water Thread Serum?",
+  "a": "Water Thread Serum — Pat two drops onto clean skin before moisturiser.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 783
+ },
+ {
+  "id": "sample76",
+  "tag": "sample",
+  "q": "What sizes are listed for Water Thread Serum?",
+  "a": "Water Thread Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 835
+ },
+ {
+  "id": "sample77",
+  "tag": "sample",
+  "q": "Please check my parcel K10078 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 195
+ },
+ {
+  "id": "sample78",
+  "tag": "sample",
+  "q": "Is there a store in district 79?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 378
+ },
+ {
+  "id": "sample79",
+  "tag": "sample",
+  "q": "What sizes are listed for Pear Nectar Serum?",
+  "a": "Pear Nectar Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 681
+ },
+ {
+  "id": "sample80",
+  "tag": "sample",
+  "q": "How do I use Silver Mist Serum?",
+  "a": "Silver Mist Serum — Pat two drops onto clean skin before moisturiser.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 895
+ },
+ {
+  "id": "sample81",
+  "tag": "sample",
+  "q": "What sizes are listed for Silver Mist Serum?",
+  "a": "Silver Mist Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 83
+ },
+ {
+  "id": "sample82",
+  "tag": "sample",
+  "q": "What is in Silver Mist Serum?",
+  "a": "Silver Mist Serum — Aqua, Propanediol, Sodium Hyaluronate, Sodium PCA, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 720
+ },
+ {
+  "id": "sample83",
+  "tag": "sample",
+  "q": "How do I use Moss Light Serum?",
+  "a": "Moss Light Serum — Pat two drops onto clean skin before moisturiser.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 825
+ },
+ {
+  "id": "sample84",
+  "tag": "sample",
+  "q": "Is there a store in district 85?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 420
+ },
+ {
+  "id": "sample85",
+  "tag": "sample",
+  "q": "How do I use Glass Tide Serum?",
+  "a": "Glass Tide Serum — Pat two drops onto clean skin before moisturiser.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 338
+ },
+ {
+  "id": "sample86",
+  "tag": "sample",
+  "q": "What sizes are listed for Glass Tide Serum?",
+  "a": "Glass Tide Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 490
+ },
+ {
+  "id": "sample87",
+  "tag": "sample",
+  "q": "What is in Glass Tide Serum?",
+  "a": "Glass Tide Serum — Aqua, Propanediol, Sodium Hyaluronate, Sorbitol, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 133
+ },
+ {
+  "id": "sample88",
+  "tag": "sample",
+  "q": "How do I use Even Ember Serum?",
+  "a": "Even Ember Serum — Pat two drops onto clean skin before moisturiser.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 289
+ },
+ {
+  "id": "sample89",
+  "tag": "sample",
+  "q": "What sizes are listed for Even Ember Serum?",
+  "a": "Even Ember Serum — 30 ml and 60 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 924
+ },
+ {
+  "id": "sample90",
+  "tag": "sample",
+  "q": "Is there a store in district 91?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 832
+ },
+ {
+  "id": "sample91",
+  "tag": "sample",
+  "q": "Please check my parcel K10092 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 702
+ },
+ {
+  "id": "sample92",
+  "tag": "sample",
+  "q": "What is in Still Water Cream?",
+  "a": "Still Water Cream — Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Jojoba Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 374
+ },
+ {
+  "id": "sample93",
+  "tag": "sample",
+  "q": "How do I use Oat Cushion Cream?",
+  "a": "Oat Cushion Cream — Press a small amount over face and neck after serum.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 445
+ },
+ {
+  "id": "sample94",
+  "tag": "sample",
+  "q": "What sizes are listed for Oat Cushion Cream?",
+  "a": "Oat Cushion Cream — 50 ml and 100 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 470
+ },
+ {
+  "id": "sample95",
+  "tag": "sample",
+  "q": "How do I use Velvet Sand Cream?",
+  "a": "Velvet Sand Cream — Press a small amount over face and neck after serum.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 456
+ },
+ {
+  "id": "sample96",
+  "tag": "sample",
+  "q": "Is there a store in district 97?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 366
+ },
+ {
+  "id": "sample97",
+  "tag": "sample",
+  "q": "What is in Velvet Sand Cream?",
+  "a": "Velvet Sand Cream — Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Argan Oil, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 99
+ },
+ {
+  "id": "sample98",
+  "tag": "sample",
+  "q": "Please check my parcel K10099 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 486
+ },
+ {
+  "id": "sample99",
+  "tag": "sample",
+  "q": "What sizes are listed for Marsh Cloud Cream?",
+  "a": "Marsh Cloud Cream — 50 ml and 100 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 856
+ },
+ {
+  "id": "sample100",
+  "tag": "sample",
+  "q": "How do I use Cotton Moon Cream?",
+  "a": "Cotton Moon Cream — Press a small amount over face and neck after serum.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 544
+ },
+ {
+  "id": "sample101",
+  "tag": "sample",
+  "q": "What sizes are listed for Cotton Moon Cream?",
+  "a": "Cotton Moon Cream — 50 ml and 100 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 400
+ },
+ {
+  "id": "sample102",
+  "tag": "sample",
+  "q": "Is there a store in district 103?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 263
+ },
+ {
+  "id": "sample103",
+  "tag": "sample",
+  "q": "How do I use Butter Shell Cream?",
+  "a": "Butter Shell Cream — Press a small amount over face and neck after serum.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 211
+ },
+ {
+  "id": "sample104",
+  "tag": "sample",
+  "q": "What sizes are listed for Butter Shell Cream?",
+  "a": "Butter Shell Cream — 50 ml and 100 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 786
+ },
+ {
+  "id": "sample105",
+  "tag": "sample",
+  "q": "Please check my parcel K10106 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 865
+ },
+ {
+  "id": "sample106",
+  "tag": "sample",
+  "q": "What sizes are listed for Mist Bank Cream?",
+  "a": "Mist Bank Cream — 50 ml and 100 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 365
+ },
+ {
+  "id": "sample107",
+  "tag": "sample",
+  "q": "What is in Mist Bank Cream?",
+  "a": "Mist Bank Cream — Aqua, Glycerin, Squalane, Glyceryl Stearate, Cetearyl Alcohol, Dimethicone, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 680
+ },
+ {
+  "id": "sample108",
+  "tag": "sample",
+  "q": "Is there a store in district 109?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 235
+ },
+ {
+  "id": "sample109",
+  "tag": "sample",
+  "q": "What sizes are listed for Paper Silk Cream?",
+  "a": "Paper Silk Cream — 50 ml and 100 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 577
+ },
+ {
+  "id": "sample110",
+  "tag": "sample",
+  "q": "How do I use Day Canopy Day Fluid?",
+  "a": "Day Canopy Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 713
+ },
+ {
+  "id": "sample111",
+  "tag": "sample",
+  "q": "What sizes are listed for Day Canopy Day Fluid?",
+  "a": "Day Canopy Day Fluid — 40 ml and 80 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 504
+ },
+ {
+  "id": "sample112",
+  "tag": "sample",
+  "q": "Please check my parcel K10113 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 614
+ },
+ {
+  "id": "sample113",
+  "tag": "sample",
+  "q": "How do I use Beach Linen Day Fluid?",
+  "a": "Beach Linen Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 101
+ },
+ {
+  "id": "sample114",
+  "tag": "sample",
+  "q": "Is there a store in district 115?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 917
+ },
+ {
+  "id": "sample115",
+  "tag": "sample",
+  "q": "How do I use Noon Shade Day Fluid?",
+  "a": "Noon Shade Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 897
+ },
+ {
+  "id": "sample116",
+  "tag": "sample",
+  "q": "What sizes are listed for Noon Shade Day Fluid?",
+  "a": "Noon Shade Day Fluid — 40 ml and 80 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 929
+ },
+ {
+  "id": "sample117",
+  "tag": "sample",
+  "q": "What is in Noon Shade Day Fluid?",
+  "a": "Noon Shade Day Fluid — Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Kaolin, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 369
+ },
+ {
+  "id": "sample118",
+  "tag": "sample",
+  "q": "How do I use Open Sky Day Fluid?",
+  "a": "Open Sky Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 865
+ },
+ {
+  "id": "sample119",
+  "tag": "sample",
+  "q": "Please check my parcel K10120 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 817
+ },
+ {
+  "id": "sample120",
+  "tag": "sample",
+  "q": "Is there a store in district 121?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 654
+ },
+ {
+  "id": "sample121",
+  "tag": "sample",
+  "q": "What sizes are listed for Ray Milk Day Fluid?",
+  "a": "Ray Milk Day Fluid — 40 ml and 80 ml and 120 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 593
+ },
+ {
+  "id": "sample122",
+  "tag": "sample",
+  "q": "What is in Ray Milk Day Fluid?",
+  "a": "Ray Milk Day Fluid — Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Corn Starch, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 58
+ },
+ {
+  "id": "sample123",
+  "tag": "sample",
+  "q": "How do I use Solar Clay Day Fluid?",
+  "a": "Solar Clay Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 135
+ },
+ {
+  "id": "sample124",
+  "tag": "sample",
+  "q": "What sizes are listed for Solar Clay Day Fluid?",
+  "a": "Solar Clay Day Fluid — 40 ml and 80 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 862
+ },
+ {
+  "id": "sample125",
+  "tag": "sample",
+  "q": "How do I use Light Sail Day Fluid?",
+  "a": "Light Sail Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 234
+ },
+ {
+  "id": "sample126",
+  "tag": "sample",
+  "q": "Is there a store in district 127?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 364
+ },
+ {
+  "id": "sample127",
+  "tag": "sample",
+  "q": "What is in Light Sail Day Fluid?",
+  "a": "Light Sail Day Fluid — Aqua, Zinc Oxide, Caprylic/Capric Triglyceride, Polyglyceryl-3 Polyricinoleate, Boron Nitride, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 182
+ },
+ {
+  "id": "sample128",
+  "tag": "sample",
+  "q": "How do I use Morning Arc Day Fluid?",
+  "a": "Morning Arc Day Fluid — Spread evenly as your final daytime layer. No SPF rating is provided. Do not rely on this for sun protection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 542
+ },
+ {
+  "id": "sample129",
+  "tag": "sample",
+  "q": "What sizes are listed for Morning Arc Day Fluid?",
+  "a": "Morning Arc Day Fluid — 40 ml and 80 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 944
+ },
+ {
+  "id": "sample130",
+  "tag": "sample",
+  "q": "How do I use Salt Garden Body Milk?",
+  "a": "Salt Garden Body Milk — Massage over dry areas of the body after a shower.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 940
+ },
+ {
+  "id": "sample131",
+  "tag": "sample",
+  "q": "What sizes are listed for Salt Garden Body Milk?",
+  "a": "Salt Garden Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 844
+ },
+ {
+  "id": "sample132",
+  "tag": "sample",
+  "q": "Is there a store in district 133?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 839
+ },
+ {
+  "id": "sample133",
+  "tag": "sample",
+  "q": "Please check my parcel K10134 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 168
+ },
+ {
+  "id": "sample134",
+  "tag": "sample",
+  "q": "What sizes are listed for Satin Wood Body Milk?",
+  "a": "Satin Wood Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 692
+ },
+ {
+  "id": "sample135",
+  "tag": "sample",
+  "q": "How do I use Golden Reed Body Milk?",
+  "a": "Golden Reed Body Milk — Massage over dry areas of the body after a shower.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 601
+ },
+ {
+  "id": "sample136",
+  "tag": "sample",
+  "q": "What sizes are listed for Golden Reed Body Milk?",
+  "a": "Golden Reed Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 625
+ },
+ {
+  "id": "sample137",
+  "tag": "sample",
+  "q": "What is in Golden Reed Body Milk?",
+  "a": "Golden Reed Body Milk — Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Argan Oil, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 582
+ },
+ {
+  "id": "sample138",
+  "tag": "sample",
+  "q": "Is there a store in district 139?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 317
+ },
+ {
+  "id": "sample139",
+  "tag": "sample",
+  "q": "What sizes are listed for Dusk Orchard Body Milk?",
+  "a": "Dusk Orchard Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 464
+ },
+ {
+  "id": "sample140",
+  "tag": "sample",
+  "q": "Please check my parcel K10141 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 408
+ },
+ {
+  "id": "sample141",
+  "tag": "sample",
+  "q": "What sizes are listed for Soft Bark Body Milk?",
+  "a": "Soft Bark Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 149
+ },
+ {
+  "id": "sample142",
+  "tag": "sample",
+  "q": "What is in Soft Bark Body Milk?",
+  "a": "Soft Bark Body Milk — Aqua, Sunflower Seed Oil, Cetyl Alcohol, Glyceryl Stearate, Ricinus Communis Seed Oil, Phenoxyethanol, Ethylhexylglycerin",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 880
+ },
+ {
+  "id": "sample143",
+  "tag": "sample",
+  "q": "How do I use Sea Cotton Body Milk?",
+  "a": "Sea Cotton Body Milk — Massage over dry areas of the body after a shower.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 77
+ },
+ {
+  "id": "sample144",
+  "tag": "sample",
+  "q": "Is there a store in district 145?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 803
+ },
+ {
+  "id": "sample145",
+  "tag": "sample",
+  "q": "How do I use Honey Vale Body Milk?",
+  "a": "Honey Vale Body Milk — Massage over dry areas of the body after a shower.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 928
+ },
+ {
+  "id": "sample146",
+  "tag": "sample",
+  "q": "What sizes are listed for Honey Vale Body Milk?",
+  "a": "Honey Vale Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 722
+ },
+ {
+  "id": "sample147",
+  "tag": "sample",
+  "q": "Please check my parcel K10148 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 269
+ },
+ {
+  "id": "sample148",
+  "tag": "sample",
+  "q": "How do I use Warm Moss Body Milk?",
+  "a": "Warm Moss Body Milk — Massage over dry areas of the body after a shower.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 347
+ },
+ {
+  "id": "sample149",
+  "tag": "sample",
+  "q": "What sizes are listed for Warm Moss Body Milk?",
+  "a": "Warm Moss Body Milk — 150 ml and 300 ml",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 811
+ },
+ {
+  "id": "sample150",
+  "tag": "sample",
+  "q": "Is there a store in district 151?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 850
+ },
+ {
+  "id": "sample151",
+  "tag": "sample",
+  "q": "How much does shipping cost?",
+  "a": "Standard shipping costs ₹60 below ₹999 and is free from ₹999.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 107
+ },
+ {
+  "id": "sample152",
+  "tag": "sample",
+  "q": "When will you dispatch?",
+  "a": "Allow 1–2 business days for dispatch.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 685
+ },
+ {
+  "id": "sample153",
+  "tag": "sample",
+  "q": "How long does delivery take?",
+  "a": "Standard delivery takes 3–7 business days after dispatch.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 676
+ },
+ {
+  "id": "sample154",
+  "tag": "sample",
+  "q": "Please check my parcel K10155 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 744
+ },
+ {
+  "id": "sample155",
+  "tag": "sample",
+  "q": "How do I track an order?",
+  "a": "Track a parcel with its order number and matching sample email.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 258
+ },
+ {
+  "id": "sample156",
+  "tag": "sample",
+  "q": "Is there a store in district 157?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 651
+ },
+ {
+  "id": "sample157",
+  "tag": "sample",
+  "q": "Can I return an opened item?",
+  "a": "Only sealed, unused products qualify for regular returns.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 59
+ },
+ {
+  "id": "sample158",
+  "tag": "sample",
+  "q": "What if my parcel arrives damaged?",
+  "a": "Report damage within 48 hours of delivery.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 255
+ },
+ {
+  "id": "sample159",
+  "tag": "sample",
+  "q": "Do I need the box?",
+  "a": "Keep the original box for collection.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 606
+ },
+ {
+  "id": "sample160",
+  "tag": "sample",
+  "q": "What does return pickup cost?",
+  "a": "Return pickup is free.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 313
+ },
+ {
+  "id": "sample161",
+  "tag": "sample",
+  "q": "Please check my parcel K10162 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 492
+ },
+ {
+  "id": "sample162",
+  "tag": "sample",
+  "q": "Is there a store in district 163?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 151
+ },
+ {
+  "id": "sample163",
+  "tag": "sample",
+  "q": "How long do refunds take?",
+  "a": "Allow 5–7 business days after approval for a refund.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 143
+ },
+ {
+  "id": "sample164",
+  "tag": "sample",
+  "q": "Are shipping fees refunded?",
+  "a": "Shipping fees are non-refundable.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 571
+ },
+ {
+  "id": "sample165",
+  "tag": "sample",
+  "q": "When are returns inspected?",
+  "a": "Inspection happens before approval.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 921
+ },
+ {
+  "id": "sample166",
+  "tag": "sample",
+  "q": "How do I cancel?",
+  "a": "Cancel before dispatch through Contact.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 159
+ },
+ {
+  "id": "sample167",
+  "tag": "sample",
+  "q": "Can I cancel after dispatch?",
+  "a": "After dispatch, follow the returns policy.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 451
+ },
+ {
+  "id": "sample168",
+  "tag": "sample",
+  "q": "Is there a store in district 169?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 176
+ },
+ {
+  "id": "sample169",
+  "tag": "sample",
+  "q": "What information should I avoid sharing?",
+  "a": "Do not type personal or health details. Use only sample order emails.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 463
+ },
+ {
+  "id": "sample170",
+  "tag": "sample",
+  "q": "Does Google process chat messages?",
+  "a": "In AI mode messages go to Google’s Gemini API. Free-tier content may be used to improve Google products.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 460
+ },
+ {
+  "id": "sample171",
+  "tag": "sample",
+  "q": "Where is my cart stored?",
+  "a": "Cart and saved items stay in this browser. Clear site data to remove them.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 725
+ },
+ {
+  "id": "sample172",
+  "tag": "sample",
+  "q": "What does support store?",
+  "a": "Support stores messages, replies, feedback and timing for quality checks. An administrator can erase all logs.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 644
+ },
+ {
+  "id": "sample173",
+  "tag": "sample",
+  "q": "Are taxes included?",
+  "a": "All prices are in Indian rupees and include taxes.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 354
+ },
+ {
+  "id": "sample174",
+  "tag": "sample",
+  "q": "Is there a store in district 175?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 178
+ },
+ {
+  "id": "sample175",
+  "tag": "sample",
+  "q": "Please check my parcel K10176 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 151
+ },
+ {
+  "id": "sample176",
+  "tag": "sample",
+  "q": "Are these medical products?",
+  "a": "Product descriptions are for cosmetic use only.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 167
+ },
+ {
+  "id": "sample177",
+  "tag": "sample",
+  "q": "How can I contact support?",
+  "a": "Use the chat bubble and request a human for a handoff.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 333
+ },
+ {
+  "id": "sample178",
+  "tag": "sample",
+  "q": "Will anyone reply to a handoff?",
+  "a": "Handoff requests are recorded. No real person will reply.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 254
+ },
+ {
+  "id": "sample179",
+  "tag": "sample",
+  "q": "What if an item is missing?",
+  "a": "For a missing item, open chat with your sample order number and sample email.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 772
+ },
+ {
+  "id": "sample180",
+  "tag": "sample",
+  "q": "Is there a store in district 181?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 911
+ },
+ {
+  "id": "sample181",
+  "tag": "sample",
+  "q": "What sizes are listed for Petal Veil Lip Balm?",
+  "a": "Petal Veil Lip Balm — 8 g and 16 g and 24 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 497
+ },
+ {
+  "id": "sample182",
+  "tag": "sample",
+  "q": "Please check my parcel K10183 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 1,
+  "ms": 470
+ },
+ {
+  "id": "sample183",
+  "tag": "sample",
+  "q": "How do I use Fig Silk Lip Balm?",
+  "a": "Fig Silk Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 741
+ },
+ {
+  "id": "sample184",
+  "tag": "sample",
+  "q": "What sizes are listed for Fig Silk Lip Balm?",
+  "a": "Fig Silk Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 581
+ },
+ {
+  "id": "sample185",
+  "tag": "sample",
+  "q": "How do I use Bare Apricot Lip Balm?",
+  "a": "Bare Apricot Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 740
+ },
+ {
+  "id": "sample186",
+  "tag": "sample",
+  "q": "Is there a store in district 187?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 512
+ },
+ {
+  "id": "sample187",
+  "tag": "sample",
+  "q": "What is in Bare Apricot Lip Balm?",
+  "a": "Bare Apricot Lip Balm — Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Jojoba Seed Oil, Tocopherol",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 156
+ },
+ {
+  "id": "sample188",
+  "tag": "sample",
+  "q": "How do I use Cocoa Drift Lip Balm?",
+  "a": "Cocoa Drift Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 561
+ },
+ {
+  "id": "sample189",
+  "tag": "sample",
+  "q": "Please check my parcel K10190 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": -1,
+  "ms": 710
+ },
+ {
+  "id": "sample190",
+  "tag": "sample",
+  "q": "How do I use Rose Clay Lip Balm?",
+  "a": "Rose Clay Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 460
+ },
+ {
+  "id": "sample191",
+  "tag": "sample",
+  "q": "What sizes are listed for Rose Clay Lip Balm?",
+  "a": "Rose Clay Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 259
+ },
+ {
+  "id": "sample192",
+  "tag": "sample",
+  "q": "Is there a store in district 193?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 379
+ },
+ {
+  "id": "sample193",
+  "tag": "sample",
+  "q": "How do I use Pearl Tea Lip Balm?",
+  "a": "Pearl Tea Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 896
+ },
+ {
+  "id": "sample194",
+  "tag": "sample",
+  "q": "What sizes are listed for Pearl Tea Lip Balm?",
+  "a": "Pearl Tea Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 863
+ },
+ {
+  "id": "sample195",
+  "tag": "sample",
+  "q": "How do I use Soft Plum Lip Balm?",
+  "a": "Soft Plum Lip Balm — Smooth a thin layer over clean lips.",
+  "unknown": false,
+  "summary": "",
+  "feedback": -1,
+  "ms": 633
+ },
+ {
+  "id": "sample196",
+  "tag": "sample",
+  "q": "Please check my parcel K10197 with a human",
+  "a": "No real person will reply.",
+  "unknown": false,
+  "summary": "Parcel enquiry\nTracking requested\nNeeds review",
+  "feedback": 0,
+  "ms": 499
+ },
+ {
+  "id": "sample197",
+  "tag": "sample",
+  "q": "What is in Soft Plum Lip Balm?",
+  "a": "Soft Plum Lip Balm — Ricinus Communis Seed Oil, Candelilla Wax, Shea Butter, Tocopherol",
+  "unknown": false,
+  "summary": "",
+  "feedback": 1,
+  "ms": 845
+ },
+ {
+  "id": "sample198",
+  "tag": "sample",
+  "q": "Is there a store in district 199?",
+  "a": "I don’t know.",
+  "unknown": true,
+  "summary": "",
+  "feedback": -1,
+  "ms": 415
+ },
+ {
+  "id": "sample199",
+  "tag": "sample",
+  "q": "What sizes are listed for Dune Melt Lip Balm?",
+  "a": "Dune Melt Lip Balm — 8 g and 16 g",
+  "unknown": false,
+  "summary": "",
+  "feedback": 0,
+  "ms": 769
+ }
+]

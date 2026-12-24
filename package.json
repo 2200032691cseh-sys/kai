@@ -1,0 +1,43 @@
+{
+  "name": "kai",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node index.mjs",
+    "test": "tsx --test unit.ts",
+    "dev": "next dev",
+    "start": "next start",
+    "build": "node check.mjs && next build --webpack",
+    "seed": "node seed.mjs && node index.mjs && node check.mjs",
+    "e2e": "playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@fontsource/dm-sans": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "lighthouse": "^13.9.1",
+    "lucide-react": "^1.95.0",
+    "next": "^16.5.3",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "web-vitals": "^6.2.3"
+  }
+}

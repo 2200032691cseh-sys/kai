@@ -1,0 +1,10 @@
+art/
+.local/
+.env*
+*.log
+test-results/
+.local.jpg
+.next/
+node_modules/
+*.tsbuildinfo
+eval/ci.json
