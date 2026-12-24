@@ -5,7 +5,7 @@ import { discover, type Advice, type Preferences } from "./discovery";
 import help from "../content/help.json";
 import ops from "../content/orders.json";
 import vectors from "../content/vectors.json";
-import { rank } from "./search";
+import { rank,retrieve } from "./search";
 import { z } from "zod";
 export const orderSchema = z.object({
   number: z
@@ -335,7 +335,7 @@ export async function chat(
     const faq=help.faq.find(f=>f.q.toLowerCase()===t) ?? (policy && help.faq[policy[1]]);
     if(faq) sources.push({url:faq.url,data:[faq.q,faq.a]});
     if (product) sources.push({ url: "/product/" + product.id, data: product });
-    for (const d of rank(t)) {
+    for (const d of await retrieve(t,async()=> (await google("gemini-embedding-2:embedContent",{content:{parts:[{text:t}]},outputDimensionality:768})).embedding.values)) {
       const live = d.url.startsWith("/product/")
         ? shop.products[Number(d.url.split("/").pop())]
         : undefined;

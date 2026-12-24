@@ -89,7 +89,7 @@ test("chat sends exact FAQs to Gemini each time and never falls back locally", a
     delete process.env.GEMINI_API_KEY;
     assert.match((await chat(question)).a, /Gemini is unavailable/);
     process.env.GEMINI_API_KEY = "test";
-    const request = context.mock.method(globalThis, "fetch", async () =>
+    const request = context.mock.method(globalThis, "fetch", async (_url:string) =>
       Response.json({
         candidates: [
           {
@@ -111,7 +111,7 @@ test("chat sends exact FAQs to Gemini each time and never falls back locally", a
       assert.equal((await chat(question)).a, (await import("./content/help.json",{with:{type:"json"}})).default.faq[1].a);
     await chat("K12345 guest1@example.com");
     await chat("My skin is burning");
-    assert.equal(request.mock.callCount(), 2);
+    assert.equal(request.mock.calls.filter(c=>String(c.arguments[0]).endsWith(":generateContent")).length,2);
     request.mock.mockImplementation(
       async () => new Response("", { status: 400 }),
     );
@@ -177,4 +177,25 @@ test("safety checks context and blocks identifiers before generation",async()=>{
  assert.match(safety("My face is suddenly getting very swollen"),/emergency/);
  assert.match(safety("I am on antibiotics"),/pharmacist/);
  for(const q of ["I am Example Shopper looking for cream","Call +91 123 456 7890"])assert.equal((await chat(q)).url,"/help/privacy");
+});
+
+test("semantic match reaches Gemini, failed embedding falls back to keywords",async(context)=>{
+ const {chat}=await import("./lib/bot");
+ const {retrieve,rank}=await import("./lib/search");
+ const {default:docs}=await import("./content/index.json",{with:{type:"json"}});
+ const env={...process.env};
+ try{
+ Object.assign(process.env,{SUPABASE_URL:"https://fixture.supabase.co",SUPABASE_SERVICE_ROLE_KEY:"fixture",GEMINI_API_KEY:"fixture",KAI_OFFLINE:"0"});
+ const calls:string[]=[];
+ context.mock.method(globalThis,"fetch",async(url:string,init:RequestInit)=>{
+ calls.push(url);
+ if(url.endsWith(":embedContent"))return Response.json({embedding:{values:Array(768).fill(1)}});
+ if(url.endsWith("kai_match"))return Response.json([{doc_id:3,similarity:1}]);
+ return Response.json({candidates:[{content:{parts:[{text:JSON.stringify({answer:"selected",source:0})}]}}]});
+ });
+ const result=await chat("parcel eta please");
+ assert.equal(result.a,docs[3].a);
+ assert.equal(calls.length,3);
+ assert.deepEqual(await retrieve("shipping",async()=>[]),rank("shipping"));
+ }finally{process.env=env}
 });
