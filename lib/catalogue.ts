@@ -79,7 +79,7 @@ export async function request(
               ? "resolution=ignore-duplicates,return=representation"
               : "return=representation",
         },
-        body: JSON.stringify(body),
+        ...(method === "GET" ? {} : { body: JSON.stringify(body) }),
         signal: AbortSignal.timeout(method === "GET" ? 1800 : 9000),
       });
     } catch {
@@ -138,23 +138,48 @@ export async function saveProduct(input: Change) {
   );
   return product.array().max(1).parse(data)[0];
 }
-export function storefront(rows:unknown){
- const byId=new Map<number,Product>();
- if(Array.isArray(rows))for(const item of rows){
- const parsed=product.safeParse(item);
- if(!parsed.success)continue;
- const p=parsed.data,variants=seed.products[p.id].variants;
- if(p.variants.length===variants.length&&p.variants.every((v,i)=>v.size===variants[i].size))byId.set(p.id,p);
- }
- const live=byId.size===seed.products.length&&Array.isArray(rows)&&rows.length===byId.size;
- return {...seed,live,products:seed.products.map(p=>byId.get(p.id)??{...p,variants:p.variants.map(v=>({...v,stock:false}))})}
+export function storefront(rows: unknown) {
+  const byId = new Map<number, Product>();
+  if (Array.isArray(rows))
+    for (const item of rows) {
+      const parsed = product.safeParse(item);
+      if (!parsed.success) continue;
+      const p = parsed.data,
+        variants = seed.products[p.id].variants;
+      if (
+        p.variants.length === variants.length &&
+        p.variants.every((v, i) => v.size === variants[i].size)
+      )
+        byId.set(p.id, p);
+    }
+  const live =
+    byId.size === seed.products.length &&
+    Array.isArray(rows) &&
+    rows.length === byId.size;
+  return {
+    ...seed,
+    live,
+    products: seed.products.map(
+      (p) =>
+        byId.get(p.id) ?? {
+          ...p,
+          variants: p.variants.map((v) => ({ ...v, stock: false })),
+        },
+    ),
+  };
 }
 export const catalogue = cache(async () => {
- if(process.env.KAI_OFFLINE==="1"||(!process.env.SUPABASE_URL&&!process.env.VERCEL))return {...seed,live:true};
- try{
- const data=await snapshot(true);
- return storefront(data.rows);
- }catch{return storefront([])}
+  if (
+    process.env.KAI_OFFLINE === "1" ||
+    (!process.env.SUPABASE_URL && !process.env.VERCEL)
+  )
+    return { ...seed, live: true };
+  try {
+    const data = await snapshot(true);
+    return storefront(data.rows);
+  } catch {
+    return storefront([]);
+  }
 });
 export const bucket = "kai-catalogue";
 export async function storage(path: string, body?: unknown) {
@@ -219,12 +244,15 @@ export async function publish(rows: Product[], version: number) {
   );
 }
 let missingUntil = 0;
-export async function snapshot(allowPartial=false) {
+export async function snapshot(allowPartial = false) {
   if (Date.now() > missingUntil) {
     try {
       const data = await request("?select=*&order=id.asc");
       if (!Array.isArray(data) || data.length)
-        return { rows: allowPartial ? data as Product[] : validate.parse(data), version: 0 };
+        return {
+          rows: allowPartial ? (data as Product[]) : validate.parse(data),
+          version: 0,
+        };
     } catch (e) {
       if (!(e instanceof Error && e.message === "Catalogue HTTP 404")) throw e;
     }

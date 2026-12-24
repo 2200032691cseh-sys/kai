@@ -16,12 +16,17 @@ export default async function Layout({
 }: {
   children: React.ReactNode;
 }) {
-  const shop=await catalogue();
+  const shop = await catalogue();
   return (
     <html lang="en">
       <body>
         <Header />
-        {!shop.live&&<p role="status" className="wrap">Some prices and availability could not be verified. Please refresh before checkout.</p>}
+        {!shop.live && (
+          <p role="status" className="wrap">
+            Some prices and availability could not be verified. Please refresh
+            before checkout.
+          </p>
+        )}
         <main>{children}</main>
         <footer className="row">
           <Link className="logo" href="/">

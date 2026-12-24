@@ -21,6 +21,6 @@ test("phone shopper discovers a product and checks it against a budget", async (
   await page.getByRole("button", { name: "Softer lips" }).click();
   await page.getByRole("button", { name: "No preference" }).click();
   await expect(page.locator(".match-card")).toHaveCount(2);
-  await page.getByRole("link",{name:/Petal Veil Lip Balm/}).click();
+  await page.getByRole("link", { name: /Petal Veil Lip Balm/ }).click();
   await expect(page).toHaveURL(/product\/0$/);
 });
