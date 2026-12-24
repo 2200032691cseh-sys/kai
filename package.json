@@ -4,15 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "lint": "oxlint --deny-warnings app lib tests unit.ts evaluate.ts vectors.mjs corpus.mjs",
+    "lint": "oxlint --deny-warnings app lib tests unit.ts evaluate.ts vectors.mjs corpus.mjs snapshot.mjs",
     "typecheck": "tsc --noEmit --noUnusedLocals",
-    "format:check": "prettier --check app lib tests unit.ts evaluate.ts vectors.mjs corpus.mjs playwright.config.ts",
+    "format:check": "prettier --check app lib tests unit.ts evaluate.ts vectors.mjs corpus.mjs snapshot.mjs playwright.config.ts",
     "test:db": "node vectors.mjs test",
     "postinstall": "node index.mjs",
     "test": "tsx --test unit.ts",
     "dev": "next dev",
     "start": "next start",
-    "build": "node check.mjs && next build --webpack",
+    "build": "node snapshot.mjs && node check.mjs && next build --webpack",
     "seed": "node seed.mjs && node index.mjs && node check.mjs",
     "e2e": "playwright test"
   },
