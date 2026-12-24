@@ -294,6 +294,7 @@ export async function chat(
   const t = message.trim().toLowerCase();
   const blocked = guard(t);
   if (blocked) return blocked;
+  if("live" in shop && shop.live===false)return reply("I can’t verify current prices or availability. Please try again shortly.","/shop",true,true);
   const unavailable = () =>
     reply(
       "Gemini is unavailable right now. Please try again later or request a handoff.",

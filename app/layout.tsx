@@ -16,10 +16,12 @@ export default async function Layout({
 }: {
   children: React.ReactNode;
 }) {
+  const shop=await catalogue();
   return (
     <html lang="en">
       <body>
         <Header />
+        {!shop.live&&<p role="status" className="wrap">Some prices and availability could not be verified. Please refresh before checkout.</p>}
         <main>{children}</main>
         <footer className="row">
           <Link className="logo" href="/">
@@ -31,7 +33,7 @@ export default async function Layout({
           <Link href="/help/privacy">Privacy</Link>
           <Link href="/help/terms">Terms</Link>
         </footer>
-        <Launcher names={(await catalogue()).products.map((p) => p.name)} />
+        <Launcher names={shop.products.map((p) => p.name)} />
       </body>
     </html>
   );

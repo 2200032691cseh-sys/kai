@@ -209,3 +209,18 @@ test("an empty vote update cannot acknowledge feedback",async(context)=>{
  await assert.rejects(logs("vote",undefined,crypto.randomUUID(),1));
  }finally{process.env=env}
 });
+
+test("unrelated invalid rows cannot roll back current prices or cascade names",async()=>{
+ const {storefront}=await import("./lib/catalogue");
+ const {refreshCopy}=await import("./lib/product-copy");
+ const {default:shop}=await import("./content/shop.json",{with:{type:"json"}});
+ const rows=shop.products.map(p=>({...structuredClone(p),revision:1}));
+ rows[0].variants[0].price=5000;
+ rows[46].name="";
+ rows[0].name=rows[1].name;rows[1].name=rows[2].name;
+ const view=storefront(rows);
+ assert.equal(view.live,false);
+ assert.equal(view.products[0].variants[0].price,5000);
+ assert(view.products[46].variants.every(v=>!v.stock));
+ assert.equal(refreshCopy(shop.products[0].name,view.products),shop.products[1].name);
+});

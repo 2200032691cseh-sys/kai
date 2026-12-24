@@ -21,7 +21,7 @@ export default function Store({
   mode = "Shop all",
   initial,
 }: {
-  data: typeof Shop;
+  data: typeof Shop & {live?:boolean};
   mode?: string;
   initial?: Filters;
 }) {
@@ -66,7 +66,7 @@ export default function Store({
       return v ? [{ p, v, i }] : [];
     }),
     subtotal = rows.reduce((a, x) => a + (x.v.stock ? x.v.price : 0), 0),
-    fee = subtotal >= 999 ? 0 : 60;
+    fee = subtotal===0 || subtotal >= 999 ? 0 : 60;
   if (mode === "Bag")
     return (
       <div className="wrap">
@@ -108,7 +108,7 @@ export default function Store({
         <Checkout
           subtotal={subtotal}
           fee={fee}
-          count={rows.filter((x) => x.v.stock).length}
+          count={data.live===false?0:rows.filter((x) => x.v.stock).length}
         />
       </div>
     );
