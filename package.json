@@ -1,7 +1,7 @@
 {
   "name": "kai",
   "version": "1.0.0",
-  "description": "",
+  "description": "AI skincare shopping assistant with source-grounded answers and a Next.js catalog.",
   "main": "index.js",
   "scripts": {
     "lint": "oxlint --deny-warnings app lib tests unit.ts evaluate.ts vectors.mjs corpus.mjs snapshot.mjs",
