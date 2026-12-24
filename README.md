@@ -4,6 +4,16 @@ Kai is a small skincare storefront with a source-grounded shopping assistant. It
 
 [Try the live demo](https://kai-rho-coral.vercel.app)
 
+## Product screenshots and demo
+
+![Kai storefront homepage](docs/media/kai-home.png)
+
+![Filtered skincare catalogue](docs/media/kai-catalog.png)
+
+![Product answer with a link to its source](docs/media/kai-source-answer.png)
+
+[Watch the core product demo (WebM)](docs/media/kai-demo.webm). The recording uses a local offline fixture.
+
 ## The problem
 
 Skincare shoppers often have to compare product details, ingredients, sizes, and prices across many pages. Kai puts those facts in one catalogue and adds a guided assistant that can point back to the page it used.
