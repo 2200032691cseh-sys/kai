@@ -85,15 +85,12 @@ export async function logs(
 }
 const rates = new Map<string, { end: number; n: number }>();
 export function limited(req: Request, max = 20) {
-  let ip =
-    req.headers.get("x-vercel-forwarded-for") ||
-    req.headers.get("x-real-ip") ||
-    req.headers.get("x-forwarded-for") ||
-    "local";
+  const ip=process.env.VERCEL?req.headers.get("x-vercel-forwarded-for")?.split(",")[0].trim()||"unknown":"local";
   let k = new URL(req.url).pathname + ip,
     now = Date.now();
   if (rates.size > 5000)
     for (let [key, r] of rates) if (r.end <= now) rates.delete(key);
+  if(rates.size>5000&&!rates.has(k))return true;
   let r = rates.get(k);
   if (!r || now >= r.end) {
     r = { end: now + 60000, n: 0 };
@@ -104,7 +101,17 @@ export function limited(req: Request, max = 20) {
 export async function input(req: Request) {
   if (Number(req.headers.get("content-length")) > 4096) return null;
   try {
-    return (await req.json()) as unknown;
+    if(!req.body)return null;
+    const reader=req.body.getReader(),decoder=new TextDecoder("utf-8",{fatal:true});
+    let bytes=0,body="";
+    while(true){
+      const {done,value}=await reader.read();
+      if(done)break;
+      bytes+=value.byteLength;
+      if(bytes>4096){void reader.cancel().catch(()=>{});return null}
+      body+=decoder.decode(value,{stream:true});
+    }
+    return JSON.parse(body+decoder.decode()) as unknown;
   } catch {
     return null;
   }

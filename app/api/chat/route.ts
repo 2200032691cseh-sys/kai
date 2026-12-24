@@ -22,8 +22,13 @@ export async function POST(req: Request) {
   if (!data.success)
     return new Response("Please check your message.", { status: 400 });
   let { message, product, session } = data.data;
-  let r = guard(message.toLowerCase()) ?? await chat(message, product, data.data.prefs, await catalogue()),
-    id:string = crypto.randomUUID();
+  const respond=async()=>guard(message.toLowerCase()) ?? chat(message,product,data.data.prefs,await catalogue());
+  let timer: ReturnType<typeof setTimeout>|undefined;
+  const r=await Promise.race([
+    respond(),new Promise<null>(resolve=>{timer=setTimeout(()=>resolve(null),12500)})
+  ]).finally(()=>clearTimeout(timer));
+  if(!r)return new Response("Please try again shortly.",{status:503});
+  let id:string = crypto.randomUUID();
   let q = r.url === "/help/privacy" || r.handoff || r.url === "/help#track" ? "[private]" : safety(message)
     ? "[Health question]"
     : message.replace(

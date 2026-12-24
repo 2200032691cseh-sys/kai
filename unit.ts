@@ -224,3 +224,12 @@ test("unrelated invalid rows cannot roll back current prices or cascade names",a
  assert(view.products[46].variants.every(v=>!v.stock));
  assert.equal(refreshCopy(shop.products[0].name,view.products),shop.products[1].name);
 });
+
+test("body limit counts actual bytes and ignores spoofed forwarding headers locally",async()=>{
+ const {input,limited}=await import("./lib/log");
+ const req=(ip:string,body:string)=>new Request("http://localhost/test",{method:"POST",headers:{"x-forwarded-for":ip},body});
+ assert.equal(await input(req("a",JSON.stringify("₹".repeat(1500)))),null);
+ assert.equal(await input(req("b",JSON.stringify("₹"))),"₹");
+ assert.equal(limited(req("a",""),1),false);
+ assert.equal(limited(req("b",""),1),true);
+});
