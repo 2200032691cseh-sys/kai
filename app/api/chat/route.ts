@@ -1,7 +1,7 @@
 import { catalogue } from "../../../lib/catalogue";
 import { after } from "next/server";
 import { z } from "zod";
-import { chat, safety } from "../../../lib/bot";
+import { chat, guard, safety } from "../../../lib/bot";
 import { logs, input, limited } from "../../../lib/log";
 import { preferences } from "../../../lib/discovery";
 
@@ -23,10 +23,9 @@ export async function POST(req: Request) {
   if (!data.success)
     return new Response("Please check your message.", { status: 400 });
   let { message, product, session } = data.data;
-  const shop = await catalogue();
-  let r = await chat(message, product, data.data.prefs, shop),
+  let r = guard(message.toLowerCase()) ?? await chat(message, product, data.data.prefs, await catalogue()),
     id = crypto.randomUUID();
-  let q = safety(message)
+  let q = r.url === "/help/privacy" || r.handoff || r.url === "/help#track" ? "[private]" : safety(message)
     ? "[Health question]"
     : message.replace(
         /\S+@\S+|\d{6,}|(?:my name is|i am|i'm) .*/gi,

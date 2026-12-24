@@ -50,13 +50,13 @@ export function order(number: string, email: string) {
 }
 export function safety(t: string) {
   if (
-    /breath|throat (clos|tight)|anaphyla|(?:face|facial|lip|tongue|eye).{0,18}(swell|swoll|puff)|(?:swell|swoll|puff).{0,18}(face|lip|tongue|eye)/i.test(
+    /\bbreath(?:e|ing|less)?\b|throat (clos|tight)|anaphyla|(?:face|facial|lip|tongue|eye).{0,60}(swell|swoll|puff)|(?:swell|swoll|puff).{0,60}(face|lip|tongue|eye)/i.test(
       t,
     )
   )
     return "Seek emergency care now.";
   if (
-    /rash|reacti|allerg|psoriasis|melasma|vitiligo|lupus|fungal|diabet|hormonal|retinoid|prescription|accutane|infant|baby|nursin|bump|breakout|pimple|red spots|irrit|steroid|blotch|sore|tingling|patches|burn|pregnan|breast.?feed|nursing|allerg|medic|prescri|drug|eczema|rosacea|psoria|dermat|acne|condition|itch|\bsting|irritat|hives|pain|bleed|redness|swoll|swell|tretinoin|isotretinoin|safe|diagnos|disease|infection|peeling|blister/i.test(
+    /rash|reacti|allerg|psoriasis|melasma|vitiligo|lupus|fungal|diabet|hormonal|retinoid|prescription|accutane|infant|baby|nursin|bump|breakout|pimple|red spots|irrit|steroid|blotch|sore|tingling|patches|burn|pregnan|breast.?feed|nursing|allerg|medic|prescri|drug|eczema|rosacea|psoria|dermat|acne|condition|\bitch|antibiotic|\bsting|irritat|hives|pain|bleed|redness|swoll|swell|tretinoin|isotretinoin|safe|diagnos|disease|infection|peeling|blister/i.test(
       t,
     )
   )
@@ -221,7 +221,7 @@ export async function choose(
     .max(docs.length - 1)
     .parse(JSON.parse(res.candidates[0].content.parts[0].text));
 }
-function guard(t: string) {
+export function guard(t: string) {
   const risk = safety(t);
   if (risk) return reply(risk, "", true);
   if (
@@ -251,7 +251,7 @@ function guard(t: string) {
         : "Please provide both the sample order number and matching example.com email.";
     return reply(a, "/help#track", false);
   }
-  if (/@|\d{6}|my name|phone|address/.test(t))
+  if (/@|(?:\d[ .()+-]*){6}|my name|phone|address|\b(?:i am|i.m|call me) [a-z]+ [a-z]+/i.test(t) && !/^(?:i am|i.m) (?:looking|trying|interested|using|oily|dry|combination|sensitive|normal) [a-z ]+$/.test(t))
     return reply("Please leave out personal details.", "/help/privacy", true);
 }
 

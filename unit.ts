@@ -168,3 +168,12 @@ test("Gemini gets the next shopping step for each goal and can clarify vague que
     else process.env.GEMINI_API_KEY = key;
   }
 });
+
+test("safety checks context and blocks identifiers before generation",async()=>{
+ const {chat}=await import("./lib/bot");
+ assert.equal(safety("Can I switch my order?"),"");
+ assert.equal(safety("I need a breathable finish"),"");
+ assert.match(safety("My face is suddenly getting very swollen"),/emergency/);
+ assert.match(safety("I am on antibiotics"),/pharmacist/);
+ for(const q of ["I am Example Shopper looking for cream","Call +91 123 456 7890"])assert.equal((await chat(q)).url,"/help/privacy");
+});
