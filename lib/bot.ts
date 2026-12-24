@@ -113,8 +113,8 @@ const rules: [RegExp, number][] = [
   [/card|payment/, 25],
   [/wishlist|cart stored/, 21],
 ];
-export async function remote(url: string, init: RequestInit, ms = 1400) {
-  for (let i = 0; i < 2; i++)
+export async function remote(url: string, init: RequestInit, ms = 1400, attempts=2) {
+  for (let i = 0; i < attempts; i++)
     try {
       let res = await fetch(url, {
         ...init,
@@ -158,7 +158,7 @@ async function google(method: string, body: unknown) {
           },
           body: JSON.stringify(body),
         },
-        process.env.KAI_BENCHMARK === "1" ? 15000 : 2200,
+        process.env.KAI_BENCHMARK === "1" ? 15000 : method.endsWith(":embedContent")?1300:3200,1,
       )
     ).json();
   } catch (error) {
@@ -294,6 +294,7 @@ export async function chat(
   const t = message.trim().toLowerCase();
   const blocked = guard(t);
   if (blocked) return blocked;
+  if("live" in shop && shop.live===false)return reply("I can’t verify current prices or availability. Please try again shortly.","/shop",true,true);
   const unavailable = () =>
     reply(
       "Gemini is unavailable right now. Please try again later or request a handoff.",

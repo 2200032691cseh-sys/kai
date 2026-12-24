@@ -1,5 +1,4 @@
 import { catalogue } from "../../../lib/catalogue";
-import { after } from "next/server";
 import { z } from "zod";
 import { chat, guard, safety } from "../../../lib/bot";
 import { logs, input, limited } from "../../../lib/log";
@@ -23,8 +22,13 @@ export async function POST(req: Request) {
   if (!data.success)
     return new Response("Please check your message.", { status: 400 });
   let { message, product, session } = data.data;
-  let r = guard(message.toLowerCase()) ?? await chat(message, product, data.data.prefs, await catalogue()),
-    id = crypto.randomUUID();
+  const respond=async()=>guard(message.toLowerCase()) ?? chat(message,product,data.data.prefs,await catalogue());
+  let timer: ReturnType<typeof setTimeout>|undefined;
+  const r=await Promise.race([
+    respond(),new Promise<null>(resolve=>{timer=setTimeout(()=>resolve(null),12500)})
+  ]).finally(()=>clearTimeout(timer));
+  if(!r)return new Response("Please try again shortly.",{status:503});
+  let id:string = crypto.randomUUID();
   let q = r.url === "/help/privacy" || r.handoff || r.url === "/help#track" ? "[private]" : safety(message)
     ? "[Health question]"
     : message.replace(
@@ -38,7 +42,6 @@ export async function POST(req: Request) {
         "Next step — review this conversation",
       ].join("\n")
     : "";
-  after(async () => {
     try {
       await logs("save", {
         id,
@@ -54,18 +57,10 @@ export async function POST(req: Request) {
         tag: "live",
       });
     } catch {
-      console.warn("Chat storage unavailable");
+      if (r.handoff) return new Response("Could not confirm your request. Please try again.",{status:503});
+      id="";
     }
-  });
-  const encoder = new TextEncoder();
-  let stream = new ReadableStream({
-    start(c) {
-      for (let chunk of r.a.match(/(?:\S+\s*){1,4}/g) || [])
-        c.enqueue(encoder.encode(chunk));
-      c.close();
-    },
-  });
-  return new Response(stream, {
+  return new Response(r.a, {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",
       "Cache-Control": "no-store",
