@@ -97,7 +97,7 @@ test("chat sends exact FAQs to Gemini each time and never falls back locally", a
               parts: [
                 {
                   text: JSON.stringify({
-                    answer: "Generated response",
+                    answer: "Shipping is INR 5000.",
                     source: 0,
                   }),
                 },
@@ -108,7 +108,7 @@ test("chat sends exact FAQs to Gemini each time and never falls back locally", a
       }),
     );
     for (let i = 0; i < 2; i++)
-      assert.equal((await chat(question)).a, "Generated response");
+      assert.equal((await chat(question)).a, (await import("./content/help.json",{with:{type:"json"}})).default.faq[1].a);
     await chat("K12345 guest1@example.com");
     await chat("My skin is burning");
     assert.equal(request.mock.callCount(), 2);
@@ -151,7 +151,7 @@ test("Gemini gets the next shopping step for each goal and can clarify vague que
       },
     );
     for (const [goal, label] of guide.goals.entries()) {
-      const first = await chat(label, undefined, { skin: 2, goal: 1 });
+      const first = await chat(label, undefined, { goal: 1 });
       assert.equal(first.advice?.prefs.goal, goal);
       assert.equal(requests.at(-1)?.sources.length, 1);
       assert.match(requests.at(-1)!.sources[0].data.step, /skin type/);
@@ -159,6 +159,7 @@ test("Gemini gets the next shopping step for each goal and can clarify vague que
       assert.match(pick.url, /^\/product\//);
       assert.equal(pick.advice?.prefs.goal, goal);
     }
+    const dry=await chat("Dry"); const match=await chat("More hydration",undefined,dry.advice?.prefs);assert.equal(match.url,"/product/20");assert.equal(match.advice?.prefs.skin,dry.advice?.prefs.skin);
     assert.equal(
       (await chat("what wiukd you reciommend")).a,
       "What is your goal?",
