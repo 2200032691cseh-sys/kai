@@ -4,15 +4,15 @@ Kai is a small skincare storefront with a source-grounded shopping assistant. It
 
 [Try the live demo](https://kai-rho-coral.vercel.app)
 
-## Product screenshots and demo
+## Chat recommendation demo
 
-![Kai storefront homepage](docs/media/kai-home.png)
+A shopper asks for more hydration for dry skin under Rs 2,000. Kai recommends Silver Mist Serum and links to its product page.
 
-![Filtered skincare catalogue](docs/media/kai-catalog.png)
+![Desktop chat recommending Silver Mist Serum](docs/media/kai-chat-recommendation-desktop.png)
 
-![Product answer with a link to its source](docs/media/kai-source-answer.png)
+![Mobile chat recommending Silver Mist Serum](docs/media/kai-chat-recommendation-mobile.png)
 
-[Watch the core product demo (WebM)](docs/media/kai-demo.webm). The recording uses a local offline fixture.
+[Watch the core recommendation flow (WebM)](docs/media/kai-demo.webm). The recording uses a local offline fixture.
 
 ## The problem
 
