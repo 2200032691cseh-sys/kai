@@ -199,3 +199,13 @@ test("semantic match reaches Gemini, failed embedding falls back to keywords",as
  assert.deepEqual(await retrieve("shipping",async()=>[]),rank("shipping"));
  }finally{process.env=env}
 });
+
+test("an empty vote update cannot acknowledge feedback",async(context)=>{
+ const {logs}=await import("./lib/log");
+ const env={...process.env};
+ try{
+ Object.assign(process.env,{SUPABASE_URL:"https://fixture.supabase.co",SUPABASE_SERVICE_ROLE_KEY:"fixture",KAI_OFFLINE:"0"});
+ context.mock.method(globalThis,"fetch",async()=>Response.json([]));
+ await assert.rejects(logs("vote",undefined,crypto.randomUUID(),1));
+ }finally{process.env=env}
+});

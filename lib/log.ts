@@ -15,7 +15,7 @@ export const record = z.object({
   tag: z.string(),
 });
 type Row = z.infer<typeof record>;
-const file = ".local/logs.json";
+const file = process.env.KAI_OFFLINE==="1"?".local/test-logs.json":".local/logs.json";
 const local = () =>
   fs.existsSync(file)
     ? record.array().parse(JSON.parse(fs.readFileSync(file, "utf8")))
@@ -40,7 +40,7 @@ export async function logs(
           : action === "erase"
             ? "?id=not.is.null"
             : action === "list"
-              ? "?order=time.desc&limit=1000"
+              ? "?order=time.desc,id.desc&limit=1000"
               : ""),
       {
         method,
@@ -48,19 +48,36 @@ export async function logs(
           apikey: key,
           ...(key.startsWith("ey") ? { Authorization: "Bearer " + key } : {}),
           "Content-Type": "application/json",
-          Prefer: "resolution=ignore-duplicates",
+          Prefer: action==="vote"?"return=representation":"resolution=ignore-duplicates",
         },
         body: JSON.stringify(action === "vote" ? { feedback } : row),
       },
     );
     if (!res.ok) throw Error();
-    return action === "list" ? record.array().parse(await res.json()) : [];
+    if(action==="vote"){
+      const saved=record.array().length(1).parse(await res.json())[0];
+      if(saved.id!==id||saved.feedback!==feedback)throw Error("Vote not recorded");
+    }
+    if(action!=="list")return [];
+    const rows=record.array().parse(await res.json());
+    let page=rows;
+    while(page.length===1000){
+      const last=page.at(-1)!;
+      const cursor=new URLSearchParams({order:"time.desc,id.desc",limit:"1000",or:"(time.lt."+last.time+",and(time.eq."+last.time+",id.lt."+last.id+"))"});
+      const next=await remote(url+"/rest/v1/chats?"+cursor,{headers:{apikey:key,...(key.startsWith("ey")?{Authorization:"Bearer "+key}:{})}});
+      if(!next.ok)throw Error("Incomplete chat history");
+      page=record.array().parse(await next.json());
+      if(page.at(-1)?.id===last.id)throw Error("Invalid cursor");
+      rows.push(...page);
+    }
+    return rows;
   }
   if (process.env.VERCEL) throw Error();
   fs.mkdirSync(".local", { recursive: true });
   let rows = local();
   if (action === "list") return rows.reverse();
   if (row) rows.push(row);
+  if(action==="vote"&&!rows.some(r=>r.id===id))throw Error("Missing message");
   if (action === "vote")
     for (let r of rows) if (r.id === id) r.feedback = feedback || 0;
   fs.writeFileSync(file, JSON.stringify(action === "erase" ? [] : rows));

@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useRef,useState } from "react";
 import Inventory from "./inventory";
 type Row = {
   id: string;
@@ -18,7 +18,9 @@ export default function Admin() {
     [rows, R] = useState<Row[]>(),
     [error, E] = useState(""),
     [filter, F] = useState("Live");
+  const revision=useRef(0);
   async function load(action: string) {
+    const current=++revision.current;
     E("Loading…");
     try {
       let res = await fetch("/api/admin", {
@@ -26,6 +28,7 @@ export default function Admin() {
         body: JSON.stringify({ password, action }),
         signal: AbortSignal.timeout(8000),
       });
+      if(current!==revision.current)return;
       if (!res.ok) {
         E(
           res.status === 503
@@ -37,10 +40,11 @@ export default function Admin() {
         return;
       }
       let d = await res.json();
+      if(current!==revision.current)return;
       R([...d.rows, ...d.sample]);
       E("");
     } catch {
-      E("Could not connect.");
+      if(current===revision.current) E("Could not connect.");
     }
   }
 
@@ -125,7 +129,7 @@ export default function Admin() {
             </button>
             <button
               onClick={() => {
-                F("Live");
+                revision.current++; E(""); F("Live");
                 R(undefined);
                 P("");
               }}
@@ -137,7 +141,7 @@ export default function Admin() {
 
           <p role="status">
             {shown.length}{" "}
-            {shown.length === 1 ? "conversation" : "conversations"} ? {count}{" "}
+            {shown.length === 1 ? "conversation" : "conversations"} · {count}{" "}
             {count === 1 ? "exchange" : "exchanges"}
           </p>
           {!shown.length && <p>No conversations in this view yet.</p>}
