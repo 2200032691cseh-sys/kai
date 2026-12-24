@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import assert from "node:assert/strict";
+if(process.argv.includes("--clear-tests")) throw Error("Global cleanup disabled. Use an isolated test store.");
 const session = crypto.randomUUID();
 const post = (route, data) =>
   fetch("http://localhost:3000/api/" + route, {
@@ -42,21 +43,4 @@ let data = await (await admin("list")).json();
 assert.equal(data.sample.length, 200);
 assert.equal(data.rows.find((x) => x.id === id).feedback, 1);
 assert.equal(data.rows.filter((x) => x.session === session).length, 17);
-if (
-  process.argv.includes("--clear-tests") &&
-  data.rows.every(
-    (x) =>
-      x.session === session ||
-      [
-        "hello",
-        "How do I use this?",
-        "Is it vegan?",
-        "Request a human",
-      ].includes(x.q),
-  )
-) {
-  assert.equal((await (await admin("erase")).json()).rows.length, 0);
-  assert.equal((await (await admin("list")).json()).rows.length, 0);
-  console.log("Test logs erased");
-}
 console.log("Admin and vote verified");
