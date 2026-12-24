@@ -8,3 +8,5 @@ test-results/
 node_modules/
 *.tsbuildinfo
 eval/ci.json
+
+content/vectors.json
