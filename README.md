@@ -1,6 +1,6 @@
 # Kai
 
-Kai is a small skincare storefront with a source-grounded shopping assistant. It helps shoppers narrow a fictional catalogue by goal, skin type, stock, size, and budget, then answer product questions using the store's own content.
+Kai is a guided skincare product finder. It helps shoppers find products that best fit their skin type, skincare goal, and budget. The chat narrows a fictional catalogue by those requirements, available sizes, and stock, then recommends a matching product and links back to its details.
 
 [Try the live demo](https://kai-rho-coral.vercel.app)
 
@@ -16,11 +16,11 @@ A shopper asks for more hydration for dry skin under Rs 2,000. Kai recommends Si
 
 ## The problem
 
-Skincare shoppers often have to compare product details, ingredients, sizes, and prices across many pages. Kai puts those facts in one catalogue and adds a guided assistant that can point back to the page it used.
+Shoppers often have to compare products across pages to find one that suits their skin type, goal, and price range. Kai collects those requirements and turns them into a guided product match, with store-backed answers for follow-up questions.
 
 ## What it does
 
-- Filters products by goal, skin type, availability, and budget.
+- Recommends in-stock products by skin type, skincare goal, and budget, with size and price details.
 - Answers product and store questions from catalogue, help, and sample order data.
 - Uses Gemini to select a relevant source; the server renders the source's verified content and links to it.
 - Screens unsafe or unsupported requests and can record a handoff request.
