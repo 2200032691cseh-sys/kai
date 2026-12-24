@@ -5,7 +5,7 @@ import { discover, type Advice, type Preferences } from "./discovery";
 import help from "../content/help.json";
 import ops from "../content/orders.json";
 import vectors from "../content/vectors.json";
-import { rank,retrieve } from "./search";
+import { rank, retrieve } from "./search";
 import { z } from "zod";
 export const orderSchema = z.object({
   number: z
@@ -113,7 +113,12 @@ const rules: [RegExp, number][] = [
   [/card|payment/, 25],
   [/wishlist|cart stored/, 21],
 ];
-export async function remote(url: string, init: RequestInit, ms = 1400, attempts=2) {
+export async function remote(
+  url: string,
+  init: RequestInit,
+  ms = 1400,
+  attempts = 2,
+) {
   for (let i = 0; i < attempts; i++)
     try {
       let res = await fetch(url, {
@@ -158,7 +163,12 @@ async function google(method: string, body: unknown) {
           },
           body: JSON.stringify(body),
         },
-        process.env.KAI_BENCHMARK === "1" ? 15000 : method.endsWith(":embedContent")?1300:3200,1,
+        process.env.KAI_BENCHMARK === "1"
+          ? 15000
+          : method.endsWith(":embedContent")
+            ? 1300
+            : 3200,
+        1,
       )
     ).json();
   } catch (error) {
@@ -251,33 +261,39 @@ export function guard(t: string) {
         : "Please provide both the sample order number and matching example.com email.";
     return reply(a, "/help#track", false);
   }
-  if (/@|(?:\d[ .()+-]*){6}|my name|phone|address|\b(?:i am|i.m|call me) [a-z]+ [a-z]+/i.test(t) && !/^(?:i am|i.m) (?:looking|trying|interested|using|oily|dry|combination|sensitive|normal) [a-z ]+$/.test(t))
+  if (
+    /@|(?:\d[ .()+-]*){6}|my name|phone|address|\b(?:i am|i.m|call me) [a-z]+ [a-z]+/i.test(
+      t,
+    ) &&
+    !/^(?:i am|i.m) (?:looking|trying|interested|using|oily|dry|combination|sensitive|normal) [a-z ]+$/.test(
+      t,
+    )
+  )
     return reply("Please leave out personal details.", "/help/privacy", true);
 }
 
-function productFact(p: typeof shop.products[number],t:string){
-    if (/price|cost|much|size|stock|available|buy/.test(t))
-      return (
-        p.name +
-          " — " +
-          p.variants
-            .map(
-              (v) =>
-                v.size +
-                " ₹" +
-                v.price +
-                " · " +
-                (v.stock ? "in stock" : "sold out"),
-            )
-            .join(", "));
-    if (/ingredient|contain|made of|what.*\bin /.test(t))
-      return (p.ingredients);
-    if (/apply|use|routine/.test(t)) return (p.use);
-    if (/caution|warning/.test(t)) return (p.caution);
-    if (/skin type|who.*for|tell me about|what is this|what is it/.test(t))
-      return (
-        p.description + " For " + p.skin.toLowerCase() + " skin.");
- return p.description;
+function productFact(p: (typeof shop.products)[number], t: string) {
+  if (/price|cost|much|size|stock|available|buy/.test(t))
+    return (
+      p.name +
+      " — " +
+      p.variants
+        .map(
+          (v) =>
+            v.size +
+            " ₹" +
+            v.price +
+            " · " +
+            (v.stock ? "in stock" : "sold out"),
+        )
+        .join(", ")
+    );
+  if (/ingredient|contain|made of|what.*\bin /.test(t)) return p.ingredients;
+  if (/apply|use|routine/.test(t)) return p.use;
+  if (/caution|warning/.test(t)) return p.caution;
+  if (/skin type|who.*for|tell me about|what is this|what is it/.test(t))
+    return p.description + " For " + p.skin.toLowerCase() + " skin.";
+  return p.description;
 }
 const generated = z.object({
   answer: z.string().trim().min(1).max(1200),
@@ -294,7 +310,13 @@ export async function chat(
   const t = message.trim().toLowerCase();
   const blocked = guard(t);
   if (blocked) return blocked;
-  if("live" in shop && shop.live===false)return reply("I can’t verify current prices or availability. Please try again shortly.","/shop",true,true);
+  if ("live" in shop && shop.live === false)
+    return reply(
+      "I can’t verify current prices or availability. Please try again shortly.",
+      "/shop",
+      true,
+      true,
+    );
   const unavailable = () =>
     reply(
       "Gemini is unavailable right now. Please try again later or request a handoff.",
@@ -320,7 +342,11 @@ export async function chat(
     ].some((c) => c.toLowerCase() === t);
   const guide = discover(
     t,
-    goal >= 0 ? { budget: prefs?.budget, skin: prefs?.skin } : named ? {} : prefs,
+    goal >= 0
+      ? { budget: prefs?.budget, skin: prefs?.skin }
+      : named
+        ? {}
+        : prefs,
     named?.id ?? id,
     shop,
   );
@@ -332,11 +358,22 @@ export async function chat(
       data: { step: guide.a, buttons: guide.advice.choices },
     });
   if (!guided) {
-    const policy=rules.find(([re])=>re.test(t));
-    const faq=help.faq.find(f=>f.q.toLowerCase()===t) ?? (policy && help.faq[policy[1]]);
-    if(faq) sources.push({url:faq.url,data:[faq.q,faq.a]});
+    const policy = rules.find(([re]) => re.test(t));
+    const faq =
+      help.faq.find((f) => f.q.toLowerCase() === t) ??
+      (policy && help.faq[policy[1]]);
+    if (faq) sources.push({ url: faq.url, data: [faq.q, faq.a] });
     if (product) sources.push({ url: "/product/" + product.id, data: product });
-    for (const d of await retrieve(t,async()=> (await google("gemini-embedding-2:embedContent",{content:{parts:[{text:t}]},outputDimensionality:768})).embedding.values)) {
+    for (const d of await retrieve(
+      t,
+      async () =>
+        (
+          await google("gemini-embedding-2:embedContent", {
+            content: { parts: [{ text: t }] },
+            outputDimensionality: 768,
+          })
+        ).embedding.values,
+    )) {
       const live = d.url.startsWith("/product/")
         ? shop.products[Number(d.url.split("/").pop())]
         : undefined;
@@ -369,12 +406,13 @@ export async function chat(
               {
                 text: JSON.stringify({
                   question: message,
-                  preferences:
-                    {
- goal: discovery.goals[goal>=0?goal:prefs?.goal ?? -1],
-                          skin: shop.skins[prefs?.skin ?? -1],
-                          budget: prefs?.budget,
-                        },
+                  preferences: {
+                    goal: discovery.goals[
+                      goal >= 0 ? goal : (prefs?.goal ?? -1)
+                    ],
+                    skin: shop.skins[prefs?.skin ?? -1],
+                    budget: prefs?.budget,
+                  },
                   sources: indexed,
                 }),
               },
@@ -399,14 +437,17 @@ export async function chat(
         JSON.parse(raw.candidates[0].content.parts[0].text),
       );
       if (result.source >= sources.length) continue;
-      if(result.answer.toUpperCase()==="UNKNOWN") return unknown();
-      if(result.source===-1) return reply("What is your goal?");
-      const source=sources[result.source];
-      if(guide && result.source===0) return {...reply(guide.a,guide.url),advice:guide.advice,model};
-      if(guided) continue;
-      const data=source.data;
-      const fact=Array.isArray(data)? data[1]:productFact(data as typeof shop.products[number],t);
-      return {...reply(fact,source.url),model};
+      if (result.answer.toUpperCase() === "UNKNOWN") return unknown();
+      if (result.source === -1) return reply("What is your goal?");
+      const source = sources[result.source];
+      if (guide && result.source === 0)
+        return { ...reply(guide.a, guide.url), advice: guide.advice, model };
+      if (guided) continue;
+      const data = source.data;
+      const fact = Array.isArray(data)
+        ? data[1]
+        : productFact(data as (typeof shop.products)[number], t);
+      return { ...reply(fact, source.url), model };
     } catch {
       continue;
     }

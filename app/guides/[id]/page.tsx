@@ -9,7 +9,7 @@ export default async function Page({
 }: {
   params: Promise<{ id: string }>;
 }) {
-  const { products, categories } = await catalogue();
+  const { products } = await catalogue();
   const { id } = await params;
   const g = guides.find((_, index) => String(index) === id);
   if (!g) notFound();

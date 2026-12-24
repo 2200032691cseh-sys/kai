@@ -22,19 +22,27 @@ export async function POST(req: Request) {
   if (!data.success)
     return new Response("Please check your message.", { status: 400 });
   let { message, product, session } = data.data;
-  const respond=async()=>guard(message.toLowerCase()) ?? chat(message,product,data.data.prefs,await catalogue());
-  let timer: ReturnType<typeof setTimeout>|undefined;
-  const r=await Promise.race([
-    respond(),new Promise<null>(resolve=>{timer=setTimeout(()=>resolve(null),12500)})
-  ]).finally(()=>clearTimeout(timer));
-  if(!r)return new Response("Please try again shortly.",{status:503});
-  let id:string = crypto.randomUUID();
-  let q = r.url === "/help/privacy" || r.handoff || r.url === "/help#track" ? "[private]" : safety(message)
-    ? "[Health question]"
-    : message.replace(
-        /\S+@\S+|\d{6,}|(?:my name is|i am|i'm) .*/gi,
-        "[private]",
-      );
+  const respond = async () =>
+    guard(message.toLowerCase()) ??
+    chat(message, product, data.data.prefs, await catalogue());
+  let timer: ReturnType<typeof setTimeout> | undefined;
+  const r = await Promise.race([
+    respond(),
+    new Promise<null>((resolve) => {
+      timer = setTimeout(() => resolve(null), 12500);
+    }),
+  ]).finally(() => clearTimeout(timer));
+  if (!r) return new Response("Please try again shortly.", { status: 503 });
+  let id: string = crypto.randomUUID();
+  let q =
+    r.url === "/help/privacy" || r.handoff || r.url === "/help#track"
+      ? "[private]"
+      : safety(message)
+        ? "[Health question]"
+        : message.replace(
+            /\S+@\S+|\d{6,}|(?:my name is|i am|i'm) .*/gi,
+            "[private]",
+          );
   let summary = r.handoff
     ? [
         "Request — " + q.replace(/\s+/g, " ").slice(0, 100),
@@ -42,24 +50,27 @@ export async function POST(req: Request) {
         "Next step — review this conversation",
       ].join("\n")
     : "";
-    try {
-      await logs("save", {
-        id,
-        session,
-        q,
-        a: r.a,
-        url: r.url,
-        unknown: r.unknown,
-        summary,
-        feedback: 0,
-        ms: Date.now() - start,
-        time: new Date().toISOString(),
-        tag: "live",
+  try {
+    await logs("save", {
+      id,
+      session,
+      q,
+      a: r.a,
+      url: r.url,
+      unknown: r.unknown,
+      summary,
+      feedback: 0,
+      ms: Date.now() - start,
+      time: new Date().toISOString(),
+      tag: "live",
+    });
+  } catch {
+    if (r.handoff)
+      return new Response("Could not confirm your request. Please try again.", {
+        status: 503,
       });
-    } catch {
-      if (r.handoff) return new Response("Could not confirm your request. Please try again.",{status:503});
-      id="";
-    }
+    id = "";
+  }
   return new Response(r.a, {
     headers: {
       "Content-Type": "text/plain; charset=utf-8",

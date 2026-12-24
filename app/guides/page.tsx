@@ -5,7 +5,7 @@ const { guides, glossary, routines } = data;
 import Link from "next/link";
 import Image from "next/image";
 export default async function Page() {
-  const { products, categories } = await catalogue();
+  const { products } = await catalogue();
   return (
     <div className="wrap read">
       <h1>The journal</h1>

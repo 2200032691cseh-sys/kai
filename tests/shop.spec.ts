@@ -87,10 +87,12 @@ test("admin closed and rate limit", async ({ request }) => {
   expect(status).toBe(429);
 });
 
-test("sold-out bags have zero shipping and no checkout",async({page})=>{
- await page.goto("/bag");
- await page.evaluate(()=>localStorage.setItem("bag",JSON.stringify(["20-0"])));
- await page.reload();
- await expect(page.getByText("Shipping ₹0",{exact:false})).toBeVisible();
- await expect(page.getByRole("button",{name:"Checkout"})).toHaveCount(0);
+test("sold-out bags have zero shipping and no checkout", async ({ page }) => {
+  await page.goto("/bag");
+  await page.evaluate(() =>
+    localStorage.setItem("bag", JSON.stringify(["20-0"])),
+  );
+  await page.reload();
+  await expect(page.getByText("Shipping ₹0", { exact: false })).toBeVisible();
+  await expect(page.getByRole("button", { name: "Checkout" })).toHaveCount(0);
 });
